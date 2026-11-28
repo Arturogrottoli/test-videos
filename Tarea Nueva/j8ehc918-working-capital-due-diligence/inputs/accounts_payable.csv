@@ -1,0 +1,30 @@
+bill,supplier,service_month,invoice_date,entered,due_date,amount,days_overdue,note
+B-5203,Arden Steel Supply,2025-12,2025-12-19,2025-12-06,2026-01-18,21560.0,-18,standard terms
+B-5206,Bristow Valves Ltd,2025-12,2025-12-19,2025-12-08,2026-01-18,64560.0,-18,standard terms
+B-5209,Calder Electrical,2025-12,2025-11-16,2025-12-14,2025-12-16,156250.0,15,standard terms
+B-5212,Delta Maintenance,2025-12,2025-12-19,2025-12-25,2026-01-18,77980.0,-18,standard terms
+B-5215,Everline Plastics,2025-12,2025-12-01,2025-12-19,2025-12-31,74590.0,0,standard terms
+B-5218,Foxhall Tools,2025-12,2025-12-07,2025-12-23,2026-01-06,122830.0,-6,standard terms
+B-5221,Greystone Fasteners,2025-12,2025-12-26,2025-12-22,2026-01-25,94370.0,-25,standard terms
+B-5224,Harbor Point Properties,2025-12,2025-11-10,2025-12-14,2025-12-10,118320.0,21,standard terms
+B-5227,Arden Steel Supply,2025-12,2025-11-27,2025-12-06,2025-12-27,88790.0,4,standard terms
+B-5230,Bristow Valves Ltd,2025-11,2025-12-03,2025-11-23,2026-01-02,104410.0,-2,standard terms
+B-5233,Calder Electrical,2025-12,2025-11-22,2025-12-05,2025-12-22,147060.0,9,standard terms
+B-5236,Delta Maintenance,2025-11,2025-11-16,2025-11-25,2025-12-16,83040.0,15,standard terms
+B-5239,Everline Plastics,2025-12,2025-12-26,2025-12-01,2026-01-25,53090.0,-25,standard terms
+B-5242,Foxhall Tools,2025-12,2025-11-22,2025-12-05,2025-12-22,155860.0,9,standard terms
+B-5245,Greystone Fasteners,2025-12,2025-12-01,2025-12-16,2025-12-31,45660.0,0,standard terms
+B-5248,Harbor Point Properties,2025-12,2025-12-13,2025-12-12,2026-01-12,142450.0,-12,standard terms
+B-5251,Arden Steel Supply,2025-11,2025-11-10,2025-11-27,2025-12-10,111790.0,21,standard terms
+B-5254,Bristow Valves Ltd,2025-12,2025-11-22,2025-12-19,2025-12-22,149060.0,9,standard terms
+B-5257,Calder Electrical,2025-12,2025-12-03,2025-12-03,2026-01-02,92810.0,-2,standard terms
+B-5260,Delta Maintenance,2025-11,2025-12-19,2025-11-30,2026-01-18,54310.0,-18,standard terms
+B-5263,Everline Plastics,2025-12,2025-11-10,2025-12-05,2025-12-10,37150.0,21,standard terms
+B-5266,Foxhall Tools,2025-12,2025-12-26,2025-12-26,2026-01-25,132670.0,-25,standard terms
+B-5269,Greystone Fasteners,2025-12,2025-11-10,2025-12-05,2025-12-10,22630.0,21,standard terms
+B-5272,Harbor Point Properties,2025-12,2025-11-22,2025-12-01,2025-12-22,55700.0,9,standard terms
+B-5275,Arden Steel Supply,2025-10,2025-09-26,2025-10-20,2025-10-26,128400.0,66,extended terms agreed: 90 days
+B-5278,Kestrel Packaging,2025-10,2025-09-18,2025-10-12,2025-10-18,61800.0,74,"on hold: damaged shipment, credit note requested"
+B-5281,NorthFreight Logistics,2025-12,2025-12-01,2026-01-09,2025-12-31,38750.0,0,December freight
+B-5284,Delta Maintenance,2025-12,2025-12-01,2026-01-14,2025-12-31,46900.0,0,December repair works
+B-5287,Calder Electrical,2026-01,2025-12-01,2026-01-06,2025-12-31,12400.0,0,January service contract

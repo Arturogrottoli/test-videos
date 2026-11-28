@@ -1,0 +1,167 @@
+month,vendor,category,amount
+2024-01,Harbor Point Properties,Rent,42000.0
+2024-01,NorthFreight Logistics,Freight,35063.69
+2024-01,Brightline Security,Security,14200.0
+2024-01,Coastal Utilities,Utilities,11257.74
+2024-01,Vantage IT Services,IT,11342.58
+2024-01,Crest Media,Marketing,14538.95
+2024-01,Delta Maintenance,Maintenance,6998.6
+2024-02,Harbor Point Properties,Rent,42000.0
+2024-02,NorthFreight Logistics,Freight,31484.32
+2024-02,Brightline Security,Security,14200.0
+2024-02,Coastal Utilities,Utilities,8354.85
+2024-02,Vantage IT Services,IT,11257.53
+2024-02,Crest Media,Marketing,15699.77
+2024-02,Delta Maintenance,Maintenance,8512.59
+2024-03,Harbor Point Properties,Rent,42000.0
+2024-03,NorthFreight Logistics,Freight,31739.28
+2024-03,Brightline Security,Security,14200.0
+2024-03,Coastal Utilities,Utilities,8830.32
+2024-03,Vantage IT Services,IT,11469.13
+2024-03,Crest Media,Marketing,21877.94
+2024-03,Delta Maintenance,Maintenance,9512.97
+2024-04,Harbor Point Properties,Rent,42000.0
+2024-04,NorthFreight Logistics,Freight,36110.72
+2024-04,Brightline Security,Security,14200.0
+2024-04,Coastal Utilities,Utilities,9075.3
+2024-04,Vantage IT Services,IT,11935.82
+2024-04,Crest Media,Marketing,15543.88
+2024-04,Delta Maintenance,Maintenance,5497.83
+2024-05,Harbor Point Properties,Rent,42000.0
+2024-05,NorthFreight Logistics,Freight,30868.24
+2024-05,Brightline Security,Security,14200.0
+2024-05,Coastal Utilities,Utilities,10830.24
+2024-05,Vantage IT Services,IT,11631.19
+2024-05,Crest Media,Marketing,15117.36
+2024-05,Delta Maintenance,Maintenance,7518.07
+2024-06,Harbor Point Properties,Rent,42000.0
+2024-06,NorthFreight Logistics,Freight,35676.9
+2024-06,Brightline Security,Security,14200.0
+2024-06,Coastal Utilities,Utilities,10208.05
+2024-06,Vantage IT Services,IT,11224.54
+2024-06,Crest Media,Marketing,21330.31
+2024-06,Delta Maintenance,Maintenance,8024.04
+2024-07,Harbor Point Properties,Rent,42000.0
+2024-07,NorthFreight Logistics,Freight,31892.02
+2024-07,Brightline Security,Security,14200.0
+2024-07,Coastal Utilities,Utilities,10171.35
+2024-07,Vantage IT Services,IT,11704.31
+2024-07,Crest Media,Marketing,15472.41
+2024-07,Delta Maintenance,Maintenance,9635.86
+2024-08,Harbor Point Properties,Rent,42000.0
+2024-08,NorthFreight Logistics,Freight,32911.6
+2024-08,Brightline Security,Security,14200.0
+2024-08,Coastal Utilities,Utilities,9459.51
+2024-08,Vantage IT Services,IT,11990.67
+2024-08,Crest Media,Marketing,21515.98
+2024-08,Delta Maintenance,Maintenance,8881.64
+2024-09,Harbor Point Properties,Rent,42000.0
+2024-09,NorthFreight Logistics,Freight,33428.14
+2024-09,Brightline Security,Security,14200.0
+2024-09,Coastal Utilities,Utilities,10640.57
+2024-09,Vantage IT Services,IT,10957.68
+2024-09,Crest Media,Marketing,20119.11
+2024-09,Delta Maintenance,Maintenance,6038.61
+2024-10,Harbor Point Properties,Rent,42000.0
+2024-10,NorthFreight Logistics,Freight,36255.17
+2024-10,Brightline Security,Security,14200.0
+2024-10,Coastal Utilities,Utilities,9960.83
+2024-10,Vantage IT Services,IT,11742.46
+2024-10,Crest Media,Marketing,19430.33
+2024-10,Delta Maintenance,Maintenance,7183.18
+2024-11,Harbor Point Properties,Rent,42000.0
+2024-11,NorthFreight Logistics,Freight,36197.62
+2024-11,Brightline Security,Security,14200.0
+2024-11,Coastal Utilities,Utilities,11054.7
+2024-11,Vantage IT Services,IT,11658.6
+2024-11,Crest Media,Marketing,18582.69
+2024-11,Delta Maintenance,Maintenance,6907.76
+2024-12,Harbor Point Properties,Rent,42000.0
+2024-12,NorthFreight Logistics,Freight,31519.23
+2024-12,Brightline Security,Security,14200.0
+2024-12,Coastal Utilities,Utilities,8457.78
+2024-12,Vantage IT Services,IT,10980.53
+2024-12,Crest Media,Marketing,22381.9
+2024-12,Delta Maintenance,Maintenance,7461.27
+2025-01,Harbor Point Properties,Rent,43680.0
+2025-01,NorthFreight Logistics,Freight,35829.75
+2025-01,Brightline Security,Security,14200.0
+2025-01,Coastal Utilities,Utilities,9067.05
+2025-01,Vantage IT Services,IT,11631.83
+2025-01,Crest Media,Marketing,14289.89
+2025-01,Delta Maintenance,Maintenance,8658.59
+2025-02,Harbor Point Properties,Rent,43680.0
+2025-02,NorthFreight Logistics,Freight,32225.25
+2025-02,Brightline Security,Security,14200.0
+2025-02,Coastal Utilities,Utilities,11240.86
+2025-02,Vantage IT Services,IT,11915.23
+2025-02,Crest Media,Marketing,15398.69
+2025-02,Delta Maintenance,Maintenance,8022.41
+2025-03,Harbor Point Properties,Rent,43680.0
+2025-03,NorthFreight Logistics,Freight,36549.96
+2025-03,Brightline Security,Security,14200.0
+2025-03,Coastal Utilities,Utilities,10300.44
+2025-03,Vantage IT Services,IT,12195.89
+2025-03,Crest Media,Marketing,20144.59
+2025-03,Delta Maintenance,Maintenance,7220.89
+2025-04,Harbor Point Properties,Rent,43680.0
+2025-04,NorthFreight Logistics,Freight,36976.1
+2025-04,Brightline Security,Security,14200.0
+2025-04,Coastal Utilities,Utilities,11022.67
+2025-04,Vantage IT Services,IT,12538.36
+2025-04,Crest Media,Marketing,16631.39
+2025-04,Delta Maintenance,Maintenance,5716.62
+2025-05,Harbor Point Properties,Rent,43680.0
+2025-05,NorthFreight Logistics,Freight,37809.6
+2025-05,Brightline Security,Security,14200.0
+2025-05,Coastal Utilities,Utilities,11466.07
+2025-05,Vantage IT Services,IT,11883.97
+2025-05,Crest Media,Marketing,21943.78
+2025-05,Delta Maintenance,Maintenance,5972.27
+2025-06,Harbor Point Properties,Rent,43680.0
+2025-06,NorthFreight Logistics,Freight,38182.9
+2025-06,Brightline Security,Security,14200.0
+2025-06,Coastal Utilities,Utilities,10863.09
+2025-06,Vantage IT Services,IT,11410.21
+2025-06,Crest Media,Marketing,19385.46
+2025-06,Delta Maintenance,Maintenance,5608.34
+2025-07,Harbor Point Properties,Rent,43680.0
+2025-07,NorthFreight Logistics,Freight,36379.57
+2025-07,Brightline Security,Security,14200.0
+2025-07,Coastal Utilities,Utilities,8950.8
+2025-07,Vantage IT Services,IT,11385.28
+2025-07,Crest Media,Marketing,19192.98
+2025-07,Delta Maintenance,Maintenance,7344.44
+2025-08,Harbor Point Properties,Rent,43680.0
+2025-08,NorthFreight Logistics,Freight,36339.57
+2025-08,Brightline Security,Security,14200.0
+2025-08,Coastal Utilities,Utilities,11603.44
+2025-08,Vantage IT Services,IT,11936.18
+2025-08,Crest Media,Marketing,23281.97
+2025-08,Delta Maintenance,Maintenance,5650.94
+2025-09,Harbor Point Properties,Rent,43680.0
+2025-09,NorthFreight Logistics,Freight,32862.55
+2025-09,Brightline Security,Security,14200.0
+2025-09,Coastal Utilities,Utilities,9146.87
+2025-09,Vantage IT Services,IT,12307.64
+2025-09,Crest Media,Marketing,19499.91
+2025-09,Delta Maintenance,Maintenance,7636.13
+2025-10,Harbor Point Properties,Rent,43680.0
+2025-10,NorthFreight Logistics,Freight,37299.55
+2025-10,Brightline Security,Security,14200.0
+2025-10,Coastal Utilities,Utilities,8926.89
+2025-10,Vantage IT Services,IT,11440.68
+2025-10,Crest Media,Marketing,17546.39
+2025-10,Delta Maintenance,Maintenance,6236.45
+2025-11,Harbor Point Properties,Rent,43680.0
+2025-11,NorthFreight Logistics,Freight,34285.59
+2025-11,Brightline Security,Security,14200.0
+2025-11,Coastal Utilities,Utilities,11294.75
+2025-11,Vantage IT Services,IT,11652.92
+2025-11,Crest Media,Marketing,16962.14
+2025-11,Delta Maintenance,Maintenance,6932.37
+2025-12,Harbor Point Properties,Rent,43680.0
+2025-12,Coastal Utilities,Utilities,9265.25
+2025-12,Vantage IT Services,IT,11930.3
+2025-12,Crest Media,Marketing,17914.14
+2025-12,Delta Maintenance,Maintenance,9686.44
