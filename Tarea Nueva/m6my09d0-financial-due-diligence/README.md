@@ -4,7 +4,7 @@ Guion para grabar la tarea **m6my09d0** en **Google Colab** (app principal), con
 
 > **Goal:** *I will perform a focused financial due diligence assessment of a simulated acquisition target, investigating revenue recognition discrepancies, accounts receivable recoverability, and the validity of management-proposed EBITDA adjustments. I will use cross-source reconciliations and historical transaction analysis to quantify material earnings and working capital risks, producing a reproducible financial analysis and an evidence-based findings report to support the acquiring company's investment decision.*
 
-**Duración estimada: ~25:59, con 35% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Objetivo 20–25 min; límite absoluto 30:00. Si tipeás a 120 car./min da ~27:07 y 38%: practicá hasta tipear cada tramo en el tiempo indicado.
+**Duración estimada: ~26:26, con 34% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Objetivo 20–25 min; límite absoluto 30:00. Si tipeás a 120 car./min da ~27:34 y 37%: practicá hasta tipear cada tramo en el tiempo indicado.
 
 **Punto de partida al grabar:**
 
@@ -29,21 +29,21 @@ Guion para grabar la tarea **m6my09d0** en **Google Colab** (app principal), con
 
 | # | Bloque | Fase | Celda | TIME | Duración |
 | - | ------ | ---- | ----- | ---- | -------- |
-| 0 | Opening | — | — | 0:00–1:04 | 1:04 |
-| 1 | Celda 1: carga e inspección | 1. Opening and data inspection | 1 | 1:04–2:38 | 1:34 |
-| 2 | Phase 1: qué contiene el libro mayor | 1. Opening and data inspection | 2 | 2:38–3:57 | 1:19 |
-| 3 | Phase 2: conciliación entre fuentes | 2. Revenue reconciliation | 3 | 3:57–5:59 | 2:02 |
-| 4 | Phase 2: rastreo del corte de ingresos | 2. Revenue reconciliation | 4 | 5:59–7:19 | 1:20 |
-| 5 | Phase 2: transacciones duplicadas | 2. Revenue reconciliation | 5 | 7:19–8:54 | 1:35 |
-| 6 | Phase 3: respaldo de cada ajuste | 3. Quality of earnings | 6 | 8:54–10:27 | 1:33 |
-| 7 | Phase 3: evidencia de reestructuración y consultoría | 3. Quality of earnings | 7 | 10:27–12:03 | 1:37 |
-| 8 | Phase 3: veredictos y EBITDA normalizado | 3. Quality of earnings | 8 | 12:03–16:12 | 4:09 |
-| 9 | Phase 3: cuentas por cobrar vencidas | 3. Receivables | 9 | 16:12–17:54 | 1:41 |
-| 10 | Phase 3: facturación a IronBridge después de la administración | 3. Receivables | 10 | 17:54–19:13 | 1:20 |
-| 11 | Phase 4: los cinco hallazgos | 4. Findings and reporting | 11 | 19:13–22:20 | 3:07 |
-| 12 | Phase 4: informe PDF y validación | 4. Findings and reporting | 12 | 22:20–24:39 | 2:19 |
-| 13 | Epilogue | — | — | 24:39–25:59 | 1:20 |
-| | **Total** | | | | **~25:59** |
+| 0 | Opening | — | — | 0:00–1:01 | 1:01 |
+| 1 | Celda 1: carga e inspección | 1. Opening and data inspection | 1 | 1:01–3:04 | 2:04 |
+| 2 | Phase 1: qué contiene el libro mayor | 1. Opening and data inspection | 2 | 3:04–4:24 | 1:19 |
+| 3 | Phase 2: conciliación entre fuentes | 2. Revenue reconciliation | 3 | 4:24–6:25 | 2:02 |
+| 4 | Phase 2: rastreo del corte de ingresos | 2. Revenue reconciliation | 4 | 6:25–7:46 | 1:20 |
+| 5 | Phase 2: transacciones duplicadas | 2. Revenue reconciliation | 5 | 7:46–9:20 | 1:35 |
+| 6 | Phase 3: respaldo de cada ajuste | 3. Quality of earnings | 6 | 9:20–10:53 | 1:33 |
+| 7 | Phase 3: evidencia de reestructuración y consultoría | 3. Quality of earnings | 7 | 10:53–12:30 | 1:37 |
+| 8 | Phase 3: veredictos y EBITDA normalizado | 3. Quality of earnings | 8 | 12:30–16:39 | 4:09 |
+| 9 | Phase 3: cuentas por cobrar vencidas | 3. Receivables | 9 | 16:39–18:20 | 1:41 |
+| 10 | Phase 3: facturación a IronBridge después de la administración | 3. Receivables | 10 | 18:20–19:40 | 1:20 |
+| 11 | Phase 4: los cinco hallazgos | 4. Findings and reporting | 11 | 19:40–22:47 | 3:07 |
+| 12 | Phase 4: informe PDF y validación | 4. Findings and reporting | 12 | 22:47–25:06 | 2:19 |
+| 13 | Epilogue | — | — | 25:06–26:26 | 1:20 |
+| | **Total** | | | | **~26:26** |
 
 *(Calculado con 130 palabras/min de narración, 135 caracteres/min de tipeo en silencio, todo sumado, más ~20 s de navegación y ejecución por bloque.)*
 
@@ -143,11 +143,11 @@ Cada bloque tiene:
 | | Cantidad | Tiempo |
 | - | -------- | ------ |
 | Tipeo en vivo (celdas 2 a 12) | 1.226 caracteres | ~9,1 min a 135 car./min (~10,2 a 120) |
-| Narración | ~1.591 palabras | ~12,2 min |
+| Narración | ~1.649 palabras | ~12,7 min |
 | Navegación y ejecución | 14 bloques | ~4,7 min |
-| **Total** | | **~25:59** (~27:07 si tipeás a 120 car./min) |
+| **Total** | | **~26:26** (~27:34 si tipeás a 120 car./min) |
 
-**Tipeo: ~35% del video a 135 car./min** (~38% a 120).
+**Tipeo: ~34% del video a 135 car./min** (~37% a 120).
 
 **Reglas de tipeo:**
 
@@ -179,19 +179,17 @@ Cada bloque tiene:
 
 ### Bloque 0. Opening
 
-**TIME:** 0:00–1:04 (1:04)
+**TIME:** 0:00–1:01 (1:01)
 
-**WHAT I DO:** hablar con la descripción de la tarea en pantalla (menos de 20 s) → minimizar → abrir Colab desde el Dock → abrir el panel Files.
+**WHAT I DO:** hablar con la descripción de la tarea en pantalla (menos de 20 s) → pasar a la segunda pestaña (Colab) → abrir el panel Files.
 
-**WHERE:** Firefox ventana 1 (descripción). Botón amarillo arriba a la izquierda. Ícono de Firefox en el Dock (Mac); segunda ventana de la lista. Ícono de carpeta en la barra lateral izquierda de Colab.
+**WHERE:** Firefox, pestaña 1 (descripción). Pestaña 2, arriba en la barra de pestañas de Firefox (Colab). Ícono de carpeta en la barra lateral izquierda de Colab.
 
 **SAY:**
 
 > 🟢 I will be beginning my task soon. Here is the workflow I have in mind. I'll reconcile the target's revenue, trace duplicates, test management's EBITDA add-backs and the receivables, and deliver a notebook and a PDF with five findings.
 
-> 🖱️ I'm minimizing the task description with the yellow button at the top left.
-
-> 🖱️ I'm clicking Firefox in the Dock and choosing the second window: my Colab notebook, financial due diligence.
+> 🖱️ I'm clicking the second tab at the top of Firefox, to leave the task description and open my Colab notebook, financial due diligence.
 
 > 🖱️ I'm clicking the folder icon on Colab's left sidebar, to show the four data room files. They're synthetic, generated with AI, and I never modify them.
 
@@ -205,7 +203,7 @@ Cada bloque tiene:
 
 ### Bloque 1. Celda 1: carga e inspección
 
-**TIME:** 1:04–2:38 (1:34)
+**TIME:** 1:01–3:04 (2:04)
 
 **WHAT I DO:** señalar cada grupo de líneas de la celda 1 (ya escrita) → Run → señalar las salidas.
 
@@ -323,11 +321,17 @@ m.groupby("Year")[["Revenue", "EBITDA", "Depreciation_Amortization", "EBIT", "Ne
 
 **SAY:**
 
-> 🖱️ I'm pointing at cell one. I wrote it before recording because it's only setup. Every analysis after it, I type live.
+> 🖱️ I'm pointing at cell one. I wrote it before recording because it's only setup. That cuts my typing time, so I can spend more of this video explaining the analysis. Every analysis after it, I type live.
 
-> 🖱️ I'm pointing at H: a fingerprint of each file, so at the end I can prove the evidence never changed.
+> 🖱️ I'm pointing at the imports and at H: a fingerprint of each file, so at the end I can prove the evidence never changed.
 
-> 🖱️ I'm pointing at COA, which maps ledger accounts to the monthly financial lines, and at the report function: the PDF template, fed only by variables I calculate live.
+> 🖱️ I'm pointing at the four read_csv lines: ledger, monthly financials, receivables aging and adjustments, plus a year column and an unsigned amount.
+
+> 🖱️ I'm pointing at COA, which maps ledger accounts to the monthly financial lines.
+
+> 🖱️ I'm pointing at the report function: the PDF template. It only formats the variables I calculate live in the next cells.
+
+> 🖱️ I'm pointing at the print lines at the bottom: the basic data checks I'll read after running.
 
 > 🖱️ I'm clicking the Run button on the left of cell one.
 
@@ -369,7 +373,7 @@ m.groupby("Year")[["Revenue", "EBITDA", "Depreciation_Amortization", "EBIT", "Ne
 
 ### Bloque 2. Phase 1: qué contiene el libro mayor
 
-**TIME:** 2:38–3:57 (1:19)
+**TIME:** 3:04–4:24 (1:19)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar dos cuentas.
 
@@ -406,7 +410,7 @@ g.groupby("Account_Name")[["Debit", "Credit"]].sum()
 
 ### Bloque 3. Phase 2: conciliación entre fuentes
 
-**TIME:** 3:57–5:59 (2:02)
+**TIME:** 4:24–6:25 (2:02)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar Revenue y SGA_Expenses.
 
@@ -453,7 +457,7 @@ rec
 
 ### Bloque 4. Phase 2: rastreo del corte de ingresos
 
-**TIME:** 5:59–7:19 (1:20)
+**TIME:** 6:25–7:46 (1:20)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las dos filas.
 
@@ -490,7 +494,7 @@ c
 
 ### Bloque 5. Phase 2: transacciones duplicadas
 
-**TIME:** 7:19–8:54 (1:35)
+**TIME:** 7:46–9:20 (1:35)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las dos filas.
 
@@ -527,7 +531,7 @@ d
 
 ### Bloque 6. Phase 3: respaldo de cada ajuste
 
-**TIME:** 8:54–10:27 (1:33)
+**TIME:** 9:20–10:53 (1:33)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → scroll a la derecha de la salida → señalar la columna `in_gl`.
 
@@ -566,7 +570,7 @@ a
 
 ### Bloque 7. Phase 3: evidencia de reestructuración y consultoría
 
-**TIME:** 10:27–12:03 (1:37)
+**TIME:** 10:53–12:30 (1:37)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las filas de reestructuración y de consultoría.
 
@@ -605,7 +609,7 @@ g[g.Account_Code.eq(6100) | g.Counterparty.str.contains("Consult")]
 
 ### Bloque 8. Phase 3: veredictos y EBITDA normalizado
 
-**TIME:** 12:03–16:12 (4:09)
+**TIME:** 12:30–16:39 (4:09)
 
 **WHAT I DO:** + Code → tipear 5 tramos → Run → señalar los tres valores.
 
@@ -679,7 +683,7 @@ E
 
 ### Bloque 9. Phase 3: cuentas por cobrar vencidas
 
-**TIME:** 16:12–17:54 (1:41)
+**TIME:** 16:39–18:20 (1:41)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar los tres clientes.
 
@@ -720,7 +724,7 @@ w
 
 ### Bloque 10. Phase 3: facturación a IronBridge después de la administración
 
-**TIME:** 17:54–19:13 (1:20)
+**TIME:** 18:20–19:40 (1:20)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar fechas y montos.
 
@@ -757,7 +761,7 @@ ib
 
 ### Bloque 11. Phase 4: los cinco hallazgos
 
-**TIME:** 19:13–22:20 (3:07)
+**TIME:** 19:40–22:47 (3:07)
 
 **WHAT I DO:** + Code → tipear 4 tramos → Run → señalar los cinco montos.
 
@@ -821,7 +825,7 @@ F
 
 ### Bloque 12. Phase 4: informe PDF y validación
 
-**TIME:** 22:20–24:39 (2:19)
+**TIME:** 22:47–25:06 (2:19)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar la salida → Files: refrescar, descargar el PDF → abrirlo en Firefox y recorrerlo → volver a la pestaña de Colab.
 
@@ -868,7 +872,7 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 
 ### Bloque 13. Epilogue
 
-**TIME:** 24:39–25:59 (1:20)
+**TIME:** 25:06–26:26 (1:20)
 
 **WHAT I DO:** Cmd + S → File → Download → Download .ipynb → scroll lento hacia arriba, sin tipear. Recién **después** abrís TaskRecorder para detener la grabación.
 
@@ -916,7 +920,7 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 - [ ] **Tools → Settings → AI assistance**: ocultá las funciones de IA.
 - [ ] **Tools → Settings → Editor**: si está la opción, desactivá las sugerencias automáticas de código.
 - [ ] Firefox: que los PDF se abran en Firefox (Settings → Applications → PDF → Open in Firefox) y que se vea el panel de descargas. Vaciá la lista de descargas.
-- [ ] Zoom (`Cmd + +`). Firefox con la ventana 1 en la descripción de la tarea y la ventana 2 en Colab.
+- [ ] Zoom (`Cmd + +`). Firefox con la pestaña 1 en la descripción de la tarea y la pestaña 2 en Colab, en la misma ventana.
 - [ ] La carpeta [reference/](reference/) tiene la guía del instructor: **no la abras en el video**.
 
 ## Checklist de resultados que deben quedar generados

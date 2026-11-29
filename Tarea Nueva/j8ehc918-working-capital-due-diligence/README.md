@@ -4,7 +4,7 @@ Guion para grabar la tarea **j8ehc918** en **Google Colab** (app principal), con
 
 > **Goal:** *I will perform a working capital due diligence assessment of a simulated acquisition target, reconciling accounts receivable, accounts payable, inventory, and historical operating balances to identify overstated assets, unrecorded liabilities, and unusual working capital fluctuations. I will quantify normalized net working capital, estimate a defensible working capital peg, and produce a reproducible financial analysis and an evidence-based report to support acquisition price negotiations.*
 
-**Duración estimada: ~25:03, con 33% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Objetivo 20–25 min; límite absoluto 30:00. Si tipeás a 120 car./min da ~26:06 y 36%: practicá hasta tipear cada tramo en el tiempo indicado.
+**Duración estimada: ~25:28, con 33% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Objetivo 20–25 min; límite absoluto 30:00. Si tipeás a 120 car./min da ~26:31 y 35%: practicá hasta tipear cada tramo en el tiempo indicado.
 
 **Punto de partida al grabar:**
 
@@ -31,21 +31,21 @@ Guion para grabar la tarea **j8ehc918** en **Google Colab** (app principal), con
 | # | Bloque | Fase | Celda | TIME | Duración |
 | - | ------ | ---- | ----- | ---- | -------- |
 | 0 | Opening | — | — | 0:00–1:01 | 1:01 |
-| 1 | Celda 1: carga y validación | 1. Data ingestion and validation | 1 | 1:01–2:28 | 1:28 |
-| 2 | Phase 2: cuentas por cobrar vencidas | 2. Component assessment | 2 | 2:28–3:42 | 1:14 |
-| 3 | Phase 2: previsión de cuentas por cobrar | 2. Component assessment | 3 | 3:42–5:26 | 1:44 |
-| 4 | Phase 2: inventario al menor entre costo y valor neto de realización | 2. Component assessment | 4 | 5:26–7:43 | 2:17 |
-| 5 | Phase 2: cuentas por pagar vencidas y registradas tarde | 2. Component assessment | 5 | 7:43–9:19 | 1:36 |
-| 6 | Phase 2: gastos operativos sin devengar | 2. Component assessment | 6 | 9:19–10:36 | 1:17 |
-| 7 | Phase 2: pasivos no registrados | 2. Component assessment | 7 | 10:36–12:25 | 1:50 |
-| 8 | Phase 3: conciliación del detalle con el balance | 3. Reconciliation and normalization | 8 | 12:25–14:31 | 2:06 |
-| 9 | Phase 3: capital de trabajo histórico | 3. Reconciliation and normalization | 9 | 14:31–16:08 | 1:36 |
-| 10 | Phase 3: alternativas de peg | 3. Reconciliation and normalization | 10 | 16:08–18:36 | 2:28 |
-| 11 | Phase 4: ajustes al capital de trabajo | 4. Peg, price and reporting | 11 | 18:36–20:24 | 1:48 |
-| 12 | Phase 4: capital de trabajo normalizado y precio | 4. Peg, price and reporting | 12 | 20:24–22:22 | 1:58 |
-| 13 | Phase 4: informe PDF y validación | 4. Peg, price and reporting | 13 | 22:22–23:57 | 1:35 |
-| 14 | Epilogue | — | — | 23:57–25:03 | 1:07 |
-| | **Total** | | | | **~25:03** |
+| 1 | Celda 1: carga y validación | 1. Data ingestion and validation | 1 | 1:01–2:53 | 1:53 |
+| 2 | Phase 2: cuentas por cobrar vencidas | 2. Component assessment | 2 | 2:53–4:07 | 1:14 |
+| 3 | Phase 2: previsión de cuentas por cobrar | 2. Component assessment | 3 | 4:07–5:51 | 1:44 |
+| 4 | Phase 2: inventario al menor entre costo y valor neto de realización | 2. Component assessment | 4 | 5:51–8:08 | 2:17 |
+| 5 | Phase 2: cuentas por pagar vencidas y registradas tarde | 2. Component assessment | 5 | 8:08–9:44 | 1:36 |
+| 6 | Phase 2: gastos operativos sin devengar | 2. Component assessment | 6 | 9:44–11:01 | 1:17 |
+| 7 | Phase 2: pasivos no registrados | 2. Component assessment | 7 | 11:01–12:50 | 1:50 |
+| 8 | Phase 3: conciliación del detalle con el balance | 3. Reconciliation and normalization | 8 | 12:50–14:56 | 2:06 |
+| 9 | Phase 3: capital de trabajo histórico | 3. Reconciliation and normalization | 9 | 14:56–16:33 | 1:36 |
+| 10 | Phase 3: alternativas de peg | 3. Reconciliation and normalization | 10 | 16:33–19:01 | 2:28 |
+| 11 | Phase 4: ajustes al capital de trabajo | 4. Peg, price and reporting | 11 | 19:01–20:49 | 1:48 |
+| 12 | Phase 4: capital de trabajo normalizado y precio | 4. Peg, price and reporting | 12 | 20:49–22:47 | 1:58 |
+| 13 | Phase 4: informe PDF y validación | 4. Peg, price and reporting | 13 | 22:47–24:22 | 1:35 |
+| 14 | Epilogue | — | — | 24:22–25:28 | 1:07 |
+| | **Total** | | | | **~25:28** |
 
 *(Calculado con 130 palabras/min de narración, 135 caracteres/min de tipeo en silencio, todo sumado, más ~20 s de navegación y ejecución por bloque.)*
 
@@ -139,11 +139,11 @@ Cada bloque tiene:
 | | Cantidad | Tiempo |
 | - | -------- | ------ |
 | Tipeo en vivo (celdas 2 a 13) | 1.127 caracteres | ~8,3 min a 135 car./min (~9,4 a 120) |
-| Narración | ~1.522 palabras | ~11,7 min |
+| Narración | ~1.576 palabras | ~12,1 min |
 | Navegación y ejecución | 15 bloques | ~5,0 min |
-| **Total** | | **~25:03** (~26:06 si tipeás a 120 car./min) |
+| **Total** | | **~25:28** (~26:31 si tipeás a 120 car./min) |
 
-**Tipeo: ~33% del video a 135 car./min** (~36% a 120).
+**Tipeo: ~33% del video a 135 car./min** (~35% a 120).
 
 **Reglas de tipeo:**
 
@@ -199,7 +199,7 @@ Cada bloque tiene:
 
 ### Bloque 1. Celda 1: carga y validación
 
-**TIME:** 1:01–2:28 (1:28)
+**TIME:** 1:01–2:53 (1:53)
 
 **WHAT I DO:** señalar cada grupo de líneas de la celda 1 (ya escrita) → Run → señalar las salidas.
 
@@ -314,9 +314,13 @@ b.iloc[-1]
 
 **SAY:**
 
-> 🖱️ I'm pointing at cell one. I wrote it before recording: it's only setup. Imports, the five files, and a fingerprint of each, to prove the evidence never changes. Everything else, I type live.
+> 🖱️ I'm pointing at cell one. I wrote it before recording because it's only setup. That cuts my typing time, so I can spend more of this video explaining the analysis. Everything else, I type live.
 
-> 🖱️ I'm pointing at the report function: the PDF template, fed only by variables I calculate live.
+> 🖱️ I'm pointing at the imports, the five read_csv files, and H: a fingerprint of each, to prove at the end the evidence never changed.
+
+> 🖱️ I'm pointing at the display line, which shows amounts with thousands separators, and at the report function: the PDF template. It only formats the variables I calculate live.
+
+> 🖱️ I'm pointing at the print lines at the bottom: the data checks I'll read after running.
 
 > 🖱️ I'm clicking the Run button on the left of cell one.
 
@@ -356,7 +360,7 @@ b.iloc[-1]
 
 ### Bloque 2. Phase 2: cuentas por cobrar vencidas
 
-**TIME:** 2:28–3:42 (1:14)
+**TIME:** 2:53–4:07 (1:14)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar tres clientes.
 
@@ -395,7 +399,7 @@ r[r.days_overdue.gt(90)]
 
 ### Bloque 3. Phase 2: previsión de cuentas por cobrar
 
-**TIME:** 3:42–5:26 (1:44)
+**TIME:** 4:07–5:51 (1:44)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar los totales por estado.
 
@@ -438,7 +442,7 @@ r.groupby("status").prov.sum()
 
 ### Bloque 4. Phase 2: inventario al menor entre costo y valor neto de realización
 
-**TIME:** 5:26–7:43 (2:17)
+**TIME:** 5:51–8:08 (2:17)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar cinco SKU (scroll a la derecha si no se ven `net_price` y `wd`).
 
@@ -491,7 +495,7 @@ i[i.units_sold_12m.eq(0) | i.wd.gt(0)]
 
 ### Bloque 5. Phase 2: cuentas por pagar vencidas y registradas tarde
 
-**TIME:** 7:43–9:19 (1:36)
+**TIME:** 8:08–9:44 (1:36)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las cinco facturas (scroll a la derecha para ver `note`).
 
@@ -534,7 +538,7 @@ p[p.days_overdue.gt(60) | p.entered.gt("2025-12-31")]
 
 ### Bloque 6. Phase 2: gastos operativos sin devengar
 
-**TIME:** 9:19–10:36 (1:17)
+**TIME:** 9:44–11:01 (1:17)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar los dos NaN de diciembre.
 
@@ -571,7 +575,7 @@ s
 
 ### Bloque 7. Phase 2: pasivos no registrados
 
-**TIME:** 10:36–12:25 (1:50)
+**TIME:** 11:01–12:50 (1:50)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar el total.
 
@@ -616,7 +620,7 @@ print(L)
 
 ### Bloque 8. Phase 3: conciliación del detalle con el balance
 
-**TIME:** 12:25–14:31 (2:06)
+**TIME:** 12:50–14:56 (2:06)
 
 **WHAT I DO:** + Code → tipear 3 tramos → Run → señalar las tres diferencias.
 
@@ -672,7 +676,7 @@ D
 
 ### Bloque 9. Phase 3: capital de trabajo histórico
 
-**TIME:** 14:31–16:08 (1:36)
+**TIME:** 14:56–16:33 (1:36)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar en el gráfico los picos de fin de año y el salto de junio de 2025.
 
@@ -713,7 +717,7 @@ b.nwc.plot();
 
 ### Bloque 10. Phase 3: alternativas de peg
 
-**TIME:** 16:08–18:36 (2:28)
+**TIME:** 16:33–19:01 (2:28)
 
 **WHAT I DO:** + Code → tipear 3 tramos → Run → señalar las cuatro alternativas.
 
@@ -775,7 +779,7 @@ P
 
 ### Bloque 11. Phase 4: ajustes al capital de trabajo
 
-**TIME:** 18:36–20:24 (1:48)
+**TIME:** 19:01–20:49 (1:48)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar los cuatro ajustes.
 
@@ -821,7 +825,7 @@ A
 
 ### Bloque 12. Phase 4: capital de trabajo normalizado y precio
 
-**TIME:** 20:24–22:22 (1:58)
+**TIME:** 20:49–22:47 (1:58)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar las tres líneas.
 
@@ -866,7 +870,7 @@ pd.Series([N, P.iloc[-1], N - P.iloc[-1]], ["normalized NWC", "peg", "price adju
 
 ### Bloque 13. Phase 4: informe PDF y validación
 
-**TIME:** 22:22–23:57 (1:35)
+**TIME:** 22:47–24:22 (1:35)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar la salida → Files: refrescar, descargar el PDF → abrirlo en Firefox y recorrerlo → volver a la pestaña de Colab.
 
@@ -911,7 +915,7 @@ print(A.sum(), h() == H)
 
 ### Bloque 14. Epilogue
 
-**TIME:** 23:57–25:03 (1:07)
+**TIME:** 24:22–25:28 (1:07)
 
 **WHAT I DO:** Cmd + S → File → Download → Download .ipynb → scroll lento hacia arriba, sin tipear. Recién **después** abrís TaskRecorder para detener la grabación.
 
