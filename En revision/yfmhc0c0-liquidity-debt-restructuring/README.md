@@ -4,7 +4,7 @@ Guion para grabar la tarea **yfmhc0c0** en **Google Colab** (app principal), con
 
 > **Goal:** *Reconstruct and stress-test the 13-week liquidity position of a simulated mid-sized company facing tightening cash availability, customer payment delays, and upcoming debt obligations. Deliver an auditable weekly liquidity model, scenario comparisons, and a justified financing action plan that maintains minimum cash requirements while respecting contractual borrowing limits.*
 
-**Duración estimada: ~29:03, con 34% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Límite absoluto: 30:00. Si tipeás a 120 car./min da ~30:17 y 37%: practicá hasta tipear cada tramo en el tiempo indicado.
+**Duración estimada: ~29:29, con 34% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Límite absoluto: 30:00. Si tipeás a 120 car./min da ~30:43 y 36%: practicá hasta tipear cada tramo en el tiempo indicado.
 
 **Punto de partida al grabar:** el notebook **liquidity_assessment** tiene la **celda 1 ya escrita** y los cinco CSV ya están subidos en el panel **Files** de Colab. La celda 1 es solo preparación: librerías, lectura de los CSV, la fecha de la semana 1, la fila del revolver, cinco fórmulas auxiliares (semana, caja de cierre, AR elegible con tope por cliente, base de préstamo y faltante hasta el mínimo) y las funciones `export()` y `summary()`. **Todo lo demás se tipea en vivo** (celdas 2 a 8). En el video se dice que la celda 1 estaba escrita y por qué.
 
@@ -22,16 +22,16 @@ Guion para grabar la tarea **yfmhc0c0** en **Google Colab** (app principal), con
 | # | Bloque | Fase | Celda | TIME | Duración |
 | - | ------ | ---- | ----- | ---- | -------- |
 | 0 | Opening | — | — | 0:00–1:33 | 1:33 |
-| 1 | Celda 1: carga y contratos | 1. Data reconstruction | 1 | 1:33–3:44 | 2:11 |
-| 2 | Phase 1: caja libre real | 1. Data reconstruction | 2 | 3:44–6:16 | 2:32 |
-| 3 | Phase 2: confiabilidad de los cobros | 2. Cash flow reliability | 3 | 6:16–8:51 | 2:35 |
-| 4 | Phase 3: forecast de 13 semanas | 3. 13-week forecast | 4 | 8:51–14:15 | 5:24 |
-| 5 | Phase 4: capacidad real de endeudamiento | 4. Financing alternatives | 5 | 14:15–18:15 | 3:59 |
-| 6 | Phase 4–5: estrategias y estrés | 4–5. Strategies and stress | 6 | 18:15–23:18 | 5:03 |
-| 7 | Phase 5: faltante bajo estrés y ajuste | 5. Mitigation and validation | 7 | 23:18–25:12 | 1:54 |
-| 8 | Phase 5: resumen, validación y archivos | 5. Validation | 8 | 25:12–27:56 | 2:43 |
-| 9 | Epilogue | — | — | 27:56–29:03 | 1:08 |
-| | **Total** | | | | **~29:03** |
+| 1 | Celda 1: carga y contratos | 1. Data reconstruction | 1 | 1:33–4:10 | 2:37 |
+| 2 | Phase 1: caja libre real | 1. Data reconstruction | 2 | 4:10–6:42 | 2:32 |
+| 3 | Phase 2: confiabilidad de los cobros | 2. Cash flow reliability | 3 | 6:42–9:17 | 2:35 |
+| 4 | Phase 3: forecast de 13 semanas | 3. 13-week forecast | 4 | 9:17–14:41 | 5:24 |
+| 5 | Phase 4: capacidad real de endeudamiento | 4. Financing alternatives | 5 | 14:41–18:41 | 3:59 |
+| 6 | Phase 4–5: estrategias y estrés | 4–5. Strategies and stress | 6 | 18:41–23:44 | 5:03 |
+| 7 | Phase 5: faltante bajo estrés y ajuste | 5. Mitigation and validation | 7 | 23:44–25:38 | 1:54 |
+| 8 | Phase 5: resumen, validación y archivos | 5. Validation | 8 | 25:38–28:21 | 2:43 |
+| 9 | Epilogue | — | — | 28:21–29:29 | 1:08 |
+| | **Total** | | | | **~29:29** |
 
 *(Calculado con 130 palabras/min de narración, 135 caracteres/min de tipeo en silencio, todo sumado, más ~20 s de navegación y ejecución por bloque.)*
 
@@ -114,11 +114,11 @@ Cada bloque tiene:
 | | Cantidad | Tiempo |
 | - | -------- | ------ |
 | Tipeo en vivo (celdas 2 a 8) | 1.336 caracteres | ~9,9 min a 135 car./min (~11,1 a 120) |
-| Narración | ~2.057 palabras | ~15,8 min |
+| Narración | ~2.113 palabras | ~16,3 min |
 | Navegación y ejecución | 10 bloques | ~3,3 min |
-| **Total** | | **~29:03** (~30:17 si tipeás a 120 car./min) |
+| **Total** | | **~29:29** (~30:43 si tipeás a 120 car./min) |
 
-**Tipeo: ~34% del video a 135 car./min** (~37% a 120).
+**Tipeo: ~34% del video a 135 car./min** (~36% a 120).
 
 **Reglas de tipeo:**
 
@@ -177,7 +177,7 @@ Cada bloque tiene:
 
 ### Bloque 1. Celda 1: carga y contratos
 
-**TIME:** 1:33–3:44 (2:11)
+**TIME:** 1:33–4:10 (2:37)
 
 **WHAT I DO:** señalar cada grupo de líneas de la celda 1 (ya escrita) → Run → señalar la salida.
 
@@ -250,13 +250,13 @@ debt.set_index("facility_id").T
 
 **SAY:**
 
-> 🖱️ I'm pointing at cell one. I wrote it before recording because it's only setup: libraries, the five files, and small helpers. Every financial decision after it I type live.
+> 🖱️ I'm pointing at cell one. I wrote it before recording because it's only setup: libraries, the five files, and small helpers. That cuts my typing time, so I can spend more of this video explaining the analysis. Every financial decision after it I type live.
 
 > 🖱️ I'm pointing at the five read_csv lines, at W1 (W one), the Monday of week one, and at r, the revolver's row.
 
-> 🖱️ I'm pointing at the helpers. W turns a date into a forecast week. c turns flows into weekly closing cash. E caps each customer's receivables, B is the revolver's borrowing base formula, and G is the gap to the 500 (five hundred) thousand minimum, rounded up to 25 (twenty-five) thousand.
+> 🖱️ I'm pointing at the five helpers: formulas I reuse, so I write them once. W turns a date into a forecast week. c turns flows into weekly closing cash. E caps each customer's receivables, and B applies the revolver's borrowing base terms; I use both in cell five. G is the gap to the 500 (five hundred) thousand minimum, rounded up to 25 (twenty-five) thousand; I use it in cells six and seven.
 
-> 🖱️ I'm pointing at export and summary at the bottom: they write my five files with new names and print an executive summary with checks.
+> 🖱️ I'm pointing at export, the monitoring list and summary at the bottom. They gather the results from the cells I type live into the risk report, print an executive summary with validation checks, and write my five files with new names.
 
 > 🖱️ I'm clicking the Run button on the left of cell one.
 
@@ -298,7 +298,7 @@ debt.set_index("facility_id").T
 
 ### Bloque 2. Phase 1: caja libre real
 
-**TIME:** 3:44–6:16 (2:32)
+**TIME:** 4:10–6:42 (2:32)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar las tres filas.
 
@@ -353,7 +353,7 @@ pos
 
 ### Bloque 3. Phase 2: confiabilidad de los cobros
 
-**TIME:** 6:16–8:51 (2:35)
+**TIME:** 6:42–9:17 (2:35)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar tres clientes.
 
@@ -406,7 +406,7 @@ d
 
 ### Bloque 4. Phase 3: forecast de 13 semanas
 
-**TIME:** 8:51–14:15 (5:24)
+**TIME:** 9:17–14:41 (5:24)
 
 **WHAT I DO:** + Code → tipear 6 tramos → Run → recorrer la tabla.
 
@@ -500,7 +500,7 @@ fc
 
 ### Bloque 5. Phase 4: capacidad real de endeudamiento
 
-**TIME:** 14:15–18:15 (3:59)
+**TIME:** 14:41–18:41 (3:59)
 
 **WHAT I DO:** + Code → tipear 5 tramos → Run → señalar las cinco filas.
 
@@ -585,7 +585,7 @@ bba
 
 ### Bloque 6. Phase 4–5: estrategias y estrés
 
-**TIME:** 18:15–23:18 (5:03)
+**TIME:** 18:41–23:44 (5:03)
 
 **WHAT I DO:** + Code → tipear 7 tramos → Run → señalar el gráfico.
 
@@ -679,7 +679,7 @@ t.plot().axhline(500000, color="k");
 
 ### Bloque 7. Phase 5: faltante bajo estrés y ajuste
 
-**TIME:** 23:18–25:12 (1:54)
+**TIME:** 23:44–25:38 (1:54)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar los mínimos.
 
@@ -728,7 +728,7 @@ t.min()
 
 ### Bloque 8. Phase 5: resumen, validación y archivos
 
-**TIME:** 25:12–27:56 (2:43)
+**TIME:** 25:38–28:21 (2:43)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar el resumen → Files: refrescar, señalar los cinco entregables y abrir el reporte de riesgo → cerrar el visor.
 
@@ -791,7 +791,7 @@ summary()
 
 ### Bloque 9. Epilogue
 
-**TIME:** 27:56–29:03 (1:08)
+**TIME:** 28:21–29:29 (1:08)
 
 **WHAT I DO:** Cmd + S → scroll lento hacia arriba, sin tipear. Recién **después** abrís TaskRecorder para detener la grabación.
 
