@@ -4,9 +4,9 @@ Guion para grabar la tarea **yfmhc0c0** en **Google Colab** (app principal), con
 
 > **Goal:** *Reconstruct and stress-test the 13-week liquidity position of a simulated mid-sized company facing tightening cash availability, customer payment delays, and upcoming debt obligations. Deliver an auditable weekly liquidity model, scenario comparisons, and a justified financing action plan that maintains minimum cash requirements while respecting contractual borrowing limits.*
 
-**Duración estimada: ~29:22, con 35% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Límite absoluto: 30:00. Si tipeás a 120 car./min da ~30:39 y 37%: practicá hasta tipear cada tramo en el tiempo indicado.
+**Duración estimada: ~29:03, con 34% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Límite absoluto: 30:00. Si tipeás a 120 car./min da ~30:17 y 37%: practicá hasta tipear cada tramo en el tiempo indicado.
 
-**Punto de partida al grabar:** el notebook **liquidity_assessment** tiene la **celda 1 ya escrita** y los cinco CSV ya están subidos en el panel **Files** de Colab. La celda 1 es solo preparación: librerías, lectura de los CSV, la fecha de la semana 1, la fila del revolver, dos fórmulas auxiliares (semana y caja de cierre) y la función `export()`. **Todo lo demás se tipea en vivo** (celdas 2 a 7). En el video se dice que la celda 1 estaba escrita y por qué.
+**Punto de partida al grabar:** el notebook **liquidity_assessment** tiene la **celda 1 ya escrita** y los cinco CSV ya están subidos en el panel **Files** de Colab. La celda 1 es solo preparación: librerías, lectura de los CSV, la fecha de la semana 1, la fila del revolver, cinco fórmulas auxiliares (semana, caja de cierre, AR elegible con tope por cliente, base de préstamo y faltante hasta el mínimo) y las funciones `export()` y `summary()`. **Todo lo demás se tipea en vivo** (celdas 2 a 8). En el video se dice que la celda 1 estaba escrita y por qué.
 
 **Reglas que cumple (iguales a las otras tareas):**
 
@@ -22,15 +22,16 @@ Guion para grabar la tarea **yfmhc0c0** en **Google Colab** (app principal), con
 | # | Bloque | Fase | Celda | TIME | Duración |
 | - | ------ | ---- | ----- | ---- | -------- |
 | 0 | Opening | — | — | 0:00–1:33 | 1:33 |
-| 1 | Celda 1: carga y contratos | 1. Data reconstruction | 1 | 1:33–3:59 | 2:26 |
-| 2 | Phase 1: caja libre real | 1. Data reconstruction | 2 | 3:59–6:31 | 2:32 |
-| 3 | Phase 2: confiabilidad de los cobros | 2. Cash flow reliability | 3 | 6:31–9:06 | 2:35 |
-| 4 | Phase 3: forecast de 13 semanas | 3. 13-week forecast | 4 | 9:06–14:31 | 5:24 |
-| 5 | Phase 4: capacidad real de endeudamiento | 4. Financing alternatives | 5 | 14:31–18:57 | 4:26 |
-| 6 | Phase 4–5: estrategias y estrés | 4–5. Strategies and stress | 6 | 18:57–24:17 | 5:20 |
-| 7 | Phase 5: validación, exportación y archivos | 5. Validation | 7 | 24:17–27:55 | 3:38 |
-| 8 | Epilogue | — | — | 27:55–29:22 | 1:27 |
-| | **Total** | | | | **~29:22** |
+| 1 | Celda 1: carga y contratos | 1. Data reconstruction | 1 | 1:33–3:44 | 2:11 |
+| 2 | Phase 1: caja libre real | 1. Data reconstruction | 2 | 3:44–6:16 | 2:32 |
+| 3 | Phase 2: confiabilidad de los cobros | 2. Cash flow reliability | 3 | 6:16–8:51 | 2:35 |
+| 4 | Phase 3: forecast de 13 semanas | 3. 13-week forecast | 4 | 8:51–14:15 | 5:24 |
+| 5 | Phase 4: capacidad real de endeudamiento | 4. Financing alternatives | 5 | 14:15–18:15 | 3:59 |
+| 6 | Phase 4–5: estrategias y estrés | 4–5. Strategies and stress | 6 | 18:15–23:18 | 5:03 |
+| 7 | Phase 5: faltante bajo estrés y ajuste | 5. Mitigation and validation | 7 | 23:18–25:12 | 1:54 |
+| 8 | Phase 5: resumen, validación y archivos | 5. Validation | 8 | 25:12–27:56 | 2:43 |
+| 9 | Epilogue | — | — | 27:56–29:03 | 1:08 |
+| | **Total** | | | | **~29:03** |
 
 *(Calculado con 130 palabras/min de narración, 135 caracteres/min de tipeo en silencio, todo sumado, más ~20 s de navegación y ejecución por bloque.)*
 
@@ -48,21 +49,23 @@ Guion para grabar la tarea **yfmhc0c0** en **Google Colab** (app principal), con
 | `debt_facilities.csv` | 3 | `facility_id, commitment, drawn, interest_rate, …, advance_rate, reserve, min_unrestricted_cash, max_leverage, ltm_ebitda` | Revolver de $1,200,000 (usado $750,000), term loan y préstamo de equipos. Caja mínima $500,000, apalancamiento máximo 3.5x |
 | `operating_forecast.csv` | 65 | `week, week_start, category, customer, amount, discretionary` | La gerencia proyecta los cobros de ventas nuevas sin mora; $179,000 de gasto discrecional; servicio de deuda de las tres líneas |
 
-**Output files** (los genera el notebook con `export()` en la celda 7):
+**Output files** (los genera `export()`, que llama `summary()` en la celda 8):
 
 | Archivo | Qué contiene | Se calcula en |
 | ------- | ------------ | ------------- |
 | `reconciled_cash_position.csv` | Caja por tipo de cuenta y estado, sin duplicados | Celda 2 |
 | `13_week_liquidity_forecast.csv` | Por semana: salidas, entradas y caja de cierre | Celda 4 |
-| `borrowing_base_analysis.csv` | AR elegible, base de préstamo, margen del compromiso y del covenant | Celda 5 |
-| `scenario_comparison.csv` | Caja de cierre semanal de los seis escenarios | Celda 6 |
-| `liquidity_risk_report.csv` | Giro recomendado y apalancamiento resultante | Celda 7 |
+| `borrowing_base_analysis.csv` | AR elegible, base de préstamo, margen del compromiso y del covenant, y base de préstamo bajo estrés | Celda 5 |
+| `scenario_comparison.csv` | Caja de cierre semanal de los seis escenarios y del ajustado | Celdas 6 y 7 |
+| `liquidity_risk_report.csv` | Giro y apalancamiento; primera semana bajo el mínimo; disponibilidad, margen de préstamo y de covenant bajo estrés; caja mínima y semana bajo estrés; faltante; diferimiento del TL-01; y cinco supuestos a monitorear | Celda 8 |
 
-Y el notebook: **`liquidity_assessment.ipynb`**.
+Y el notebook: **`liquidity_assessment.ipynb`**, con el resumen ejecutivo y los controles que imprime `summary()` en la celda 8.
 
 **Dónde está cada restricción del Goal:** todas en la fila `RCF-01` de `debt_facilities.csv`: `min_unrestricted_cash` (500,000), `commitment` (1,200,000), `max_leverage` (3.5) con `ltm_ebitda`, y `advance_rate`, `reserve` y `drawn` para la base de préstamo.
 
-**Supuesto documentado:** el archivo no trae límite de concentración. Northwind es el 46% del AR abierto, así que se aplica un **tope de 25% por cliente**, un criterio estándar de los préstamos respaldados por cuentas a cobrar. Se dice en voz alta. No cambia la capacidad final, porque el límite que manda es el del apalancamiento.
+**Supuesto documentado:** el archivo no trae límite de concentración. Northwind es el 46% del AR abierto, así que se aplica un **tope de 25% por cliente**, un criterio estándar de los préstamos respaldados por cuentas a cobrar. Se dice en voz alta. En el caso normal no cambia la capacidad, porque manda el covenant ($235,000).
+
+**Revisión (pedido del revisor):** antes, `credit` y `credit_stress` usaban la misma capacidad de $235,000. Ahora el estrés también ajusta el crédito: si Northwind se atrasa, el banco **baja el límite de concentración de 25% a 10%**. La base de préstamo cae a **$136,858**, que pasa a ser el límite que manda. Solo el 61% del giro de $225,000 queda disponible. Con eso, el plan estresado baja a **$430,767 en la semana 11** (faltan $69,233). El ajuste: acordar ya con First Harbor Bank diferir **$75,000 de la cuota de $168,000 del TL-01** de la semana 8. Así el mínimo estresado queda en **$505,767**, sin deuda nueva. El apalancamiento bajo estrés queda en 3.41x (margen de covenant: $98,142).
 
 **Cómo cubre cada fase del prompt:**
 
@@ -71,8 +74,8 @@ Y el notebook: **`liquidity_assessment.ipynb`**.
 | 1. Financial data reconstruction | 1, 2 | Duplicados detectados; caja libre de $525,938 (sin duplicados, con cheques pendientes, sin la cuenta restringida) |
 | 2. Cash flow reliability | 3 | Mora mediana de los últimos 90 días por cliente: Northwind 26,5 días |
 | 3. 13-week forecast | 4 | Entradas, salidas y cierre por semana. Debajo del mínimo desde la semana 1; piso de $301,347 en la semana 9 (déficit de $198,653) |
-| 4. Financing alternatives | 5, 6 | Capacidad real $235,000 (manda el covenant). Seis escenarios comparados |
-| 5. Mitigation and validation | 6, 7 | Plan combinado: postergar, estirar y girar $225,000. Mínimo $710,707; con estrés $518,909; apalancamiento 3.49x. Los cinco CSV exportados |
+| 4. Financing alternatives | 5, 6 | Capacidad real $235,000 (manda el covenant); bajo estrés, $136,858 (manda la base de préstamo). Seis escenarios comparados |
+| 5. Mitigation and validation | 6, 7, 8 | Plan combinado: postergar, estirar y girar $225,000. Mínimo $710,707; apalancamiento 3.49x. Con estrés, $430,767 → diferir $75,000 del TL-01 → $505,767. Resumen ejecutivo, controles y los cinco CSV exportados |
 
 **Los números que tenés que tener claros:**
 
@@ -80,10 +83,11 @@ Y el notebook: **`liquidity_assessment.ipynb`**.
 | --------- | ------------------------- | -------------- | -------- |
 | `base` (no hacer nada) | $301,347 | No | Hay que actuar |
 | `credit` (girar toda la capacidad, $235k) | $536,347 | Sí | Rechazado: no aguanta el estrés |
-| `credit_stress` (lo mismo con Northwind 2 semanas más tarde) | $348,449 | No | Prueba del rechazo |
+| `credit_stress` (Northwind 2 semanas más tarde y capacidad de $136,858) | $250,306 | No | Prueba del rechazo |
 | `levers` (postergar discrecional + estirar proveedores no críticos) | $485,707 | No | Rechazado: no alcanza solo |
 | `combined` (palancas + giro de $225k) | $710,707 | Sí | **Elegido** |
-| `stress` (combinado con Northwind 2 semanas más tarde) | $518,909 | Sí | El plan aguanta |
+| `stress` (combinado con Northwind 2 semanas más tarde; solo se pueden girar $136,858) | $430,767 (semana 11) | No | Falta $69,233 |
+| `adjusted` (stress + diferir $75,000 del TL-01 de la semana 8) | $505,767 | Sí | **El plan aguanta con el ajuste** |
 
 ---
 
@@ -109,12 +113,12 @@ Cada bloque tiene:
 
 | | Cantidad | Tiempo |
 | - | -------- | ------ |
-| Tipeo en vivo (celdas 2 a 7) | 1.380 caracteres | ~10,2 min a 135 car./min (~11,5 a 120) |
-| Narración | ~2.099 palabras | ~16,1 min |
-| Navegación y ejecución | 9 bloques | ~3,0 min |
-| **Total** | | **~29:22** (~30:39 si tipeás a 120 car./min) |
+| Tipeo en vivo (celdas 2 a 8) | 1.336 caracteres | ~9,9 min a 135 car./min (~11,1 a 120) |
+| Narración | ~2.057 palabras | ~15,8 min |
+| Navegación y ejecución | 10 bloques | ~3,3 min |
+| **Total** | | **~29:03** (~30:17 si tipeás a 120 car./min) |
 
-**Tipeo: ~35% del video a 135 car./min** (~38% a 120).
+**Tipeo: ~34% del video a 135 car./min** (~37% a 120).
 
 **Reglas de tipeo:**
 
@@ -173,7 +177,7 @@ Cada bloque tiene:
 
 ### Bloque 1. Celda 1: carga y contratos
 
-**TIME:** 1:33–3:59 (2:26)
+**TIME:** 1:33–3:44 (2:11)
 
 **WHAT I DO:** señalar cada grupo de líneas de la celda 1 (ya escrita) → Run → señalar la salida.
 
@@ -193,13 +197,51 @@ W1 = pd.Timestamp("2026-11-23")
 r = debt.iloc[0]
 W = lambda s: (s - W1).dt.days.clip(0) // 7 + 1
 c = lambda x: cash0 + x.groupby("week").amount.sum().loc[:13].cumsum()
+E = lambda lim: o.groupby("customer").amount.sum().clip(upper=o.amount.sum() * lim).sum()
+B = lambda e: round(r.advance_rate * e - r.reserve - r.drawn, 2)
+G = lambda s: np.ceil((500000 - s.min()) / 25000) * 25000
 
 def export():
     pos.round(2).to_csv("reconciled_cash_position.csv")
     fc.rename(int).round(2).to_csv("13_week_liquidity_forecast.csv")
     bba.round(2).rename("amount").to_csv("borrowing_base_analysis.csv")
     t.rename(int).round(2).to_csv("scenario_comparison.csv")
-    k.round(4).rename("value").to_csv("liquidity_risk_report.csv")
+    pd.concat([k.round(4), K.round(4), pd.Series(MONITOR)]).rename("value").to_csv("liquidity_risk_report.csv")
+
+MONITOR = {"monitor_northwind": "Northwind Retail collections: 46% of open receivables and the slowest payer",
+           "monitor_borrowing_base": "Lender concentration limit and advance rate on the revolver borrowing base",
+           "monitor_covenant": "LTM EBITDA used in the 3.5x leverage covenant",
+           "monitor_tl01": "Agreement with First Harbor Bank to defer part of the week 8 TL-01 payment",
+           "monitor_suppliers": "Extended payment terms with non-critical suppliers"}
+
+def summary():
+    global K
+    d0 = min(x, a)
+    tl = debt.set_index("facility_id").scheduled_payment["TL-01"]
+    K = pd.Series({"base_first_week_below_min": int((t.base < 500000).idxmax()),
+                   "revised_availability": a,
+                   "draw_accessible": d0,
+                   "draw_accessible_share": d0 / x,
+                   "borrowing_headroom_base_plan": cap - x,
+                   "borrowing_headroom_stress": a - d0,
+                   "stress_min_cash": t.stress.min(),
+                   "stress_min_week": int(t.stress.idxmin()),
+                   "stress_shortfall": max(0, 500000 - t.stress.min()),
+                   "stress_leverage": (debt.drawn.sum() + d0) / r.ltm_ebitda,
+                   "covenant_headroom_stress": r.max_leverage * r.ltm_ebitda - debt.drawn.sum() - d0,
+                   "tl01_deferral": y,
+                   "adjusted_min_cash": t.adjusted.min()})
+    f0 = "${:,.0f}".format
+    print("EXECUTIVE SUMMARY")
+    print(f"- Base case: below the $500,000 minimum from week {int(K.base_first_week_below_min)}; low point {f0(t.base.min())} in week {int(t.base.idxmin())}.")
+    print(f"- Plan: defer discretionary spend, stretch non-critical suppliers, draw {f0(x)} on RCF-01; leverage {k.leverage:.2f}x; low point {f0(t.combined.min())}.")
+    print(f"- Stress: lender cuts the concentration limit from 25% to 10%; availability falls from {f0(cap)} to {f0(a)}: {K.draw_accessible_share:.0%} of the draw.")
+    print(f"- Stressed low point {f0(K.stress_min_cash)} in week {int(K.stress_min_week)}: shortfall {f0(K.stress_shortfall)}; leverage {K.stress_leverage:.2f}x vs 3.5x.")
+    print(f"- Recommendation: keep the plan and agree now with First Harbor Bank to defer {f0(y)} of the {f0(tl)} TL-01 payment due in week 8;")
+    print(f"  with it, the stressed low point is {f0(K.adjusted_min_cash)}. Monitor Northwind, the borrowing base terms and covenant EBITDA.")
+    print("CHECKS:", all([K.adjusted_min_cash >= 500000, t.combined.min() >= 500000, k.leverage <= r.max_leverage,
+                         K.stress_leverage <= r.max_leverage, x <= cap, a <= x, y <= tl, len(t) == 13]))
+    export()
 
 for n, d in {"bank": b, "ar": ar, "ap": ap, "debt": debt, "op": op}.items():
     print(n, d.shape, "| duplicate rows:", d.duplicated().sum())
@@ -208,27 +250,23 @@ debt.set_index("facility_id").T
 
 **SAY:**
 
-> 🖱️ I'm pointing at cell one, at the top of the notebook. I wrote it before recording because it's only setup: libraries, the five files, and two small helpers. Every financial decision after it I type live.
+> 🖱️ I'm pointing at cell one. I wrote it before recording because it's only setup: libraries, the five files, and small helpers. Every financial decision after it I type live.
 
-> 🖱️ I'm pointing at the five read_csv lines: bank, receivables, payables, debt and the operating forecast, with their dates parsed.
+> 🖱️ I'm pointing at the five read_csv lines, at W1 (W one), the Monday of week one, and at r, the revolver's row.
 
-> 🖱️ I'm pointing at W1 (W one), the Monday of week one, and r, the revolver's row in the debt file.
+> 🖱️ I'm pointing at the helpers. W turns a date into a forecast week. c turns flows into weekly closing cash. E caps each customer's receivables, B is the revolver's borrowing base formula, and G is the gap to the 500 (five hundred) thousand minimum, rounded up to 25 (twenty-five) thousand.
 
-> 🖱️ I'm pointing at the two helpers below. W turns a date into a forecast week; past-due items fall into week one. c turns any set of flows into weekly closing cash, starting from the opening cash I'll calculate in cell two.
-
-> 🖱️ I'm pointing at the export function. It writes my five deliverables at the end, all with new names, so the inputs stay untouched.
+> 🖱️ I'm pointing at export and summary at the bottom: they write my five files with new names and print an executive summary with checks.
 
 > 🖱️ I'm clicking the Run button on the left of cell one.
 
-> 🖱️ I'm pointing at the bank line under cell one: 163 (one hundred sixty-three) rows and 5 (five) duplicate rows.
-
-> 🖱️ I'm pointing at the other four lines: receivables, payables, debt and the operating forecast have no duplicate rows.
+> 🖱️ I'm pointing at the bank line under cell one: 5 (five) duplicate rows. The other four files have none.
 
 > 🖱️ I'm pointing at the RCF-01 (R C F zero one) column of the debt table, below the counts.
 
 > 🟢 The revolver has a 1.2 (one point two) million commitment, 750 (seven hundred fifty) thousand already drawn, an 80 (eighty) percent advance rate and a 150 (one hundred fifty) thousand reserve. The covenant is 3.5 (three point five) times leverage on 1.07 (one point zero seven) million of EBITDA, and the minimum cash is 500 (five hundred) thousand.
 
-> 🖱️ I'm pointing at the term loan column: a 168 (one hundred sixty-eight) thousand dollar payment in January, inside my 13 (thirteen) weeks.
+> 🖱️ I'm pointing at the term loan column: a 168 (one hundred sixty-eight) thousand payment in January, week 8 (eight) of my forecast.
 
 **WHY:** el revisor ve de dónde sale cada restricción: todas están en `debt_facilities.csv`, no inventadas.
 
@@ -247,7 +285,12 @@ debt.set_index("facility_id").T
 - `r = debt.iloc[0]`: the revolver row (RCF-01).
 - `W = lambda s: (s - W1).dt.days.clip(0) // 7 + 1`: date → week number; anything already due lands in week 1.
 - `c = lambda x: cash0 + x.groupby("week").amount.sum().loc[:13].cumsum()`: weekly closing cash for weeks 1–13 from opening cash `cash0` (defined in cell 2).
-- `def export(): ...`: writes the five deliverables; it runs only when cell 7 calls it.
+- `E = lambda lim: ...`: eligible receivables: open AR per customer capped at `lim` of the total (`o` is defined in cell 4).
+- `B = lambda e: round(r.advance_rate * e - r.reserve - r.drawn, 2)`: revolver borrowing base availability for eligible AR `e`.
+- `G = lambda s: np.ceil((500000 - s.min()) / 25000) * 25000`: gap between the lowest weekly cash and the 500,000 minimum, rounded up to 25,000.
+- `def export(): ...`: writes the five deliverables; `summary()` calls it in cell 8.
+- `MONITOR = {...}`: the five treasury assumptions to monitor, added to the risk report.
+- `def summary(): ...`: builds the stress metrics `K`, prints the executive summary and the validation checks, then exports; runs in cell 8.
 - `for n, d in {...}.items(): print(...)`: shape and exact duplicate rows of each file.
 - `debt.set_index("facility_id").T`: debt facilities, one column per facility.
 
@@ -255,7 +298,7 @@ debt.set_index("facility_id").T
 
 ### Bloque 2. Phase 1: caja libre real
 
-**TIME:** 3:59–6:31 (2:32)
+**TIME:** 3:44–6:16 (2:32)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar las tres filas.
 
@@ -310,7 +353,7 @@ pos
 
 ### Bloque 3. Phase 2: confiabilidad de los cobros
 
-**TIME:** 6:31–9:06 (2:35)
+**TIME:** 6:16–8:51 (2:35)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar tres clientes.
 
@@ -363,7 +406,7 @@ d
 
 ### Bloque 4. Phase 3: forecast de 13 semanas
 
-**TIME:** 9:06–14:31 (5:24)
+**TIME:** 8:51–14:15 (5:24)
 
 **WHAT I DO:** + Code → tipear 6 tramos → Run → recorrer la tabla.
 
@@ -457,9 +500,9 @@ fc
 
 ### Bloque 5. Phase 4: capacidad real de endeudamiento
 
-**TIME:** 14:31–18:57 (4:26)
+**TIME:** 14:15–18:15 (3:59)
 
-**WHAT I DO:** + Code → tipear 5 tramos → Run → señalar las cuatro filas.
+**WHAT I DO:** + Code → tipear 5 tramos → Run → señalar las cinco filas.
 
 **WHERE:** **+ Code** arriba a la izquierda; la celda 5 aparece debajo de la salida de la celda 4.
 
@@ -469,78 +512,80 @@ fc
 
 > 🟢 The revolver says 1.2 (one point two) million, but that's never what you can really draw. Cell five calculates the real number.
 
-> 🗣️⌨️ First line of cell five: eligible receivables. Open invoices only, so the disputed ones are out, and each customer capped at 25 (twenty-five) percent of the total. The file has no concentration limit, so that cap is my documented assumption.
+> 🗣️⌨️ First line of cell five: eligible receivables, with each customer capped at 25 (twenty-five) percent. The file has no concentration limit, so that cap is my documented assumption.
 
 ```python
-e = o.groupby("customer").amount.sum().clip(upper=o.amount.sum() / 4).sum()
+e = E(.25)
 ```
-*(75 caracteres · ~33 s)*
+*(10 caracteres · ~4 s)*
 
-> 🗣️⌨️ Next line of cell five: the borrowing base, 80 (eighty) percent of eligible receivables, minus the reserve, minus what's already drawn.
+> 🗣️⌨️ Next line of cell five: the borrowing base, 80 (eighty) percent of eligible, minus the reserve and what's drawn. Then the room under the commitment.
 
 ```python
-bba = pd.Series({"eligible": e, "base": r.advance_rate * e - r.reserve - r.drawn, 
+bba = pd.Series({"eligible": e, "base": B(e), "commitment": r.commitment - r.drawn, 
 ```
-*(82 caracteres · ~36 s)*
-
-> 🗣️⌨️ Same line, continuing: room left under the commitment.
-
-*(sigue en la misma línea, sin Enter)*
-
-```python
-"commitment": r.commitment - r.drawn, 
-```
-*(38 caracteres · ~17 s)*
+*(84 caracteres · ~37 s)*
 
 > 🗣️⌨️ Same line, continuing: room left under the leverage covenant, 3.5 (three point five) times EBITDA minus all the debt.
 
 *(sigue en la misma línea, sin Enter)*
 
 ```python
-"leverage": r.max_leverage * r.ltm_ebitda - debt.drawn.sum()})
+"leverage": r.max_leverage * r.ltm_ebitda - debt.drawn.sum(), 
 ```
 *(62 caracteres · ~28 s)*
 
-> 🗣️⌨️ Last lines of cell five: the real capacity is the smallest of the three limits.
+> 🗣️⌨️ Same line, continuing: the stress test for credit. If Northwind slows down, the bank tightens the concentration limit, so I cut it to 10 (ten) percent.
+
+*(sigue en la misma línea, sin Enter)*
 
 ```python
-cap = bba.iloc[1:].min()
+"stress": B(E(.1))})
+```
+*(20 caracteres · ~9 s)*
+
+> 🗣️⌨️ Last lines of cell five: cap, the real capacity, is the smallest of the three limits. a is the capacity under stress.
+
+```python
+cap = bba.iloc[1:4].min()
+a = min(cap, bba.stress)
 bba
 ```
-*(28 caracteres · ~12 s)*
+*(54 caracteres · ~24 s)*
 
 > 🖱️ I'm clicking the Run button on the left of cell five.
 
-> 🖱️ I'm pointing at eligible under cell five: about 1.6 (one point six) million.
+> 🖱️ I'm pointing at eligible under cell five: about 1.6 (one point six) million, after capping Northwind.
 
-> 🟢 The 25 (twenty-five) percent cap removed about 426 (four hundred twenty-six) thousand of Northwind's invoices. Lending against one customer that pays a month late isn't safe.
-
-> 🖱️ I'm pointing at base and commitment, in the middle of the output under cell five.
-
-> 🟢 There's 450 (four hundred fifty) thousand left under the commitment, but the borrowing base only supports about 380 (three hundred eighty) thousand.
+> 🖱️ I'm pointing at base and commitment: about 380 (three hundred eighty) and 450 (four hundred fifty) thousand.
 
 > 🖱️ I'm pointing at leverage: 235 (two hundred thirty-five) thousand, the smallest.
 
-> 🟢 The covenant is the binding limit. Of the 1.2 (one point two) million revolver, I can really draw 235 (two hundred thirty-five) thousand. Drawing more would break the 3.5 (three point five) times leverage.
+> 🟢 The covenant is the binding limit. Of the 1.2 (one point two) million revolver, I can really draw 235 (two hundred thirty-five) thousand.
 
-**WHY:** la capacidad es el mínimo de tres límites. Se demuestra que el compromiso nominal no está disponible: manda el covenant de apalancamiento.
+> 🖱️ I'm pointing at stress at the bottom: about 137 (one hundred thirty-seven) thousand.
 
-**EXPECTED RESULT:** `eligible 1599898.56`, `base 379918.848`, `commitment 450000.0`, `leverage 235000.0`.
+> 🟢 Under stress, the borrowing base becomes the binding limit, and my capacity drops by more than 40 (forty) percent.
 
-**VERIFY BEFORE CONTINUING:** `leverage` es el menor de los tres; `cap` = 235,000.
+**WHY:** la capacidad es el mínimo de tres límites: en el caso normal manda el covenant ($235,000). La revisión agrega el estrés del crédito: el banco baja el límite de concentración de 25% a 10% y la base de préstamo cae a $136,858, que pasa a mandar.
+
+**EXPECTED RESULT:** `eligible 1599898.56`, `base 379918.85`, `commitment 450000.00`, `leverage 235000.00`, `stress 136857.56`.
+
+**VERIFY BEFORE CONTINUING:** `leverage` es el menor de las filas 2 a 4; `cap` = 235,000 y `a` = 136,857.56.
 
 📘 **What each line does** (para vos, no se lee):
 
-- `e = o.groupby("customer").amount.sum().clip(upper=o.amount.sum() / 4).sum()`: open AR per customer, capped at 25% of total open AR, then summed.
-- `bba = pd.Series({...})`: eligible AR; borrowing base (advance rate × eligible − reserve − drawn); room under the commitment; room under the leverage covenant.
-- `cap = bba.iloc[1:].min()`: real availability, the lowest of the three limits.
+- `e = E(.25)`: open AR per customer, capped at 25% of total open AR, then summed (helper from cell 1).
+- `bba = pd.Series({...})`: eligible AR; borrowing base `B(e)` (advance rate × eligible − reserve − drawn); room under the commitment; room under the leverage covenant; borrowing base with a 10% concentration limit.
+- `cap = bba.iloc[1:4].min()`: real availability, the lowest of the three limits (rows 2 to 4).
+- `a = min(cap, bba.stress)`: availability under the stressed borrowing base.
 - `bba`: shows the analysis.
 
 ---
 
 ### Bloque 6. Phase 4–5: estrategias y estrés
 
-**TIME:** 18:57–24:17 (5:20)
+**TIME:** 18:15–23:18 (5:03)
 
 **WHAT I DO:** + Code → tipear 7 tramos → Run → señalar el gráfico.
 
@@ -557,40 +602,40 @@ p = f[f.discretionary.ne("Y")]
 ```
 *(30 caracteres · ~13 s)*
 
-> 🗣️⌨️ Next line of cell six: the second lever, pay suppliers later, but only by the days each one accepts. Critical suppliers accept zero, so they're never delayed.
+> 🗣️⌨️ Next line of cell six: the second lever, pay suppliers later, but only by the days each one accepts. Critical suppliers accept zero.
 
 ```python
 q = p.assign(week=p.week + p.max_extension_days.fillna(0) // 7)
 ```
 *(63 caracteres · ~28 s)*
 
-> 🗣️⌨️ Next line: the downside. N pushes the customer with the longest delay, Northwind, two more weeks.
+> 🗣️⌨️ Next line: the downside. N pushes Northwind, the slowest payer, two more weeks.
 
 ```python
 N = lambda x: x.assign(week=x.week + 2 * x.customer.eq(d.idxmax()))
 ```
 *(67 caracteres · ~30 s)*
 
-> 🗣️⌨️ Next line of cell six: the draw I need so the stressed plan stays above 500 (five hundred) thousand, rounded up to 25 (twenty-five) thousand.
+> 🗣️⌨️ Next line of cell six: x, the draw I need so the stressed plan stays above the minimum. That's G of the stressed levers.
 
 ```python
-x = np.ceil((500000 - c(N(q)).min()) / 25000) * 25000
+x = G(c(N(q)))
 ```
-*(53 caracteres · ~24 s)*
+*(14 caracteres · ~6 s)*
 
-> 🗣️⌨️ Next line: the scenario table. Base, credit only, and credit only under stress.
+> 🗣️⌨️ Next line: the scenario table. Base, credit only, and credit under stress, with the stressed capacity a.
 
 ```python
-t = pd.DataFrame({"base": c(f), "credit": c(f) + cap, "credit_stress": c(N(f)) + cap, 
+t = pd.DataFrame({"base": c(f), "credit": c(f) + cap, "credit_stress": c(N(f)) + a, 
 ```
-*(86 caracteres · ~38 s)*
+*(84 caracteres · ~37 s)*
 
-> 🗣️⌨️ Same line, continuing: levers only, the combined plan, and the combined plan under stress.
+> 🗣️⌨️ Same line, continuing: levers only, the combined plan, and the combined plan under stress, where I can only draw up to a.
 
 *(sigue en la misma línea, sin Enter)*
 
 ```python
-"levers": c(q), "combined": c(q) + x, "stress": c(N(q)) + x})
+"levers": c(q), "combined": c(q) + x, "stress": c(N(q)) + a})
 ```
 *(61 caracteres · ~27 s)*
 
@@ -603,21 +648,21 @@ t.plot().axhline(500000, color="k");
 
 > 🖱️ I'm clicking the Run button on the left of cell six.
 
-> 🖱️ I'm pointing at the black horizontal line in the chart under cell six: the 500 (five hundred) thousand minimum.
+> 🖱️ I'm pointing at the black line: the minimum. The blue line, base, is below it in 9 (nine) of the 13 (thirteen) weeks.
 
-> 🖱️ I'm pointing at the blue line, base: below the minimum in 9 (nine) of the 13 (thirteen) weeks.
+> 🖱️ I'm pointing at the orange line, credit only: above. The green one, credit under stress, is below almost every week.
 
-> 🖱️ I'm pointing at the orange line, credit only: above. The green one, credit under stress, drops well below.
-
-> 🟢 Drawing all 235 (two hundred thirty-five) thousand uses the whole capacity and still fails if Northwind slips. That's why I reject credit only.
+> 🟢 Credit alone only works if nothing goes wrong. I reject it.
 
 > 🖱️ I'm pointing at the red line, levers: it dips under the minimum. Cutting costs alone isn't enough.
 
-> 🖱️ I'm pointing at the purple line, combined, and the brown one, stress: both stay above the black line every week.
+> 🖱️ I'm pointing at the purple line, combined: above every week. And the brown one, stress: below from week 8 (eight) to week 11 (eleven).
 
-**WHY:** el giro `x` se dimensiona sobre el caso estresado, no sobre el base: así el plan aguanta el riesgo de concentración. Estirar a proveedores críticos se descarta por la consecuencia operativa (cortan el suministro).
+> 🟢 With the tighter borrowing base, the plan has a gap under stress. Cell seven sizes the fix.
 
-**EXPECTED RESULT:** un gráfico con seis líneas y una horizontal negra en 500,000. Colores: `base` azul, `credit` naranja, `credit_stress` verde, `levers` rojo, `combined` violeta (la de más arriba), `stress` marrón. Debajo del mínimo: `base` en 9 semanas, `credit_stress` en 7, `levers` en las semanas 1 y 9; `credit`, `combined` y `stress` nunca.
+**WHY:** el giro `x` se dimensiona sobre el caso estresado. La revisión hace que los escenarios estresados solo puedan girar la capacidad estresada `a`: así el estrés afecta a los cobros **y** al crédito, que era lo que faltaba.
+
+**EXPECTED RESULT:** un gráfico con seis líneas y una horizontal negra en 500,000. Colores: `base` azul, `credit` naranja, `credit_stress` verde, `levers` rojo, `combined` violeta (la de más arriba), `stress` marrón. Debajo del mínimo: `base` en 9 semanas, `credit_stress` en 12 (todas menos la 5), `levers` en las semanas 1 y 9, `stress` en las semanas 8 a 11; `credit` y `combined` nunca.
 
 **VERIFY BEFORE CONTINUING:** aparece el gráfico sin error. Si aparece una línea de texto tipo `<matplotlib.lines.Line2D…>`, falta el `;` al final.
 
@@ -626,108 +671,143 @@ t.plot().axhline(500000, color="k");
 - `p = f[f.discretionary.ne("Y")]`: flows without discretionary spending (deferred beyond week 13).
 - `q = p.assign(week=p.week + p.max_extension_days.fillna(0) // 7)`: payables moved by their allowed extension, in whole weeks; critical suppliers have 0.
 - `N = lambda x: x.assign(week=x.week + 2 * x.customer.eq(d.idxmax()))`: stress: the slowest payer's collections two weeks later.
-- `x = np.ceil((500000 - c(N(q)).min()) / 25000) * 25000`: draw needed to keep the stressed plan at the minimum, rounded up to 25,000.
-- `t = pd.DataFrame({...})`: weekly closing cash for six scenarios.
-- `t.plot().axhline(500000, color="k");`: chart with the minimum cash line in black, so it doesn't share the blue of `base`.
+- `x = G(c(N(q)))`: draw needed to keep the stressed plan at the minimum, rounded up to 25,000 (helper `G` from cell 1).
+- `t = pd.DataFrame({...})`: weekly closing cash for six scenarios; the two stressed ones can only draw the stressed capacity `a`.
+- `t.plot().axhline(500000, color="k");`: chart with the minimum cash line in black.
 
 ---
 
-### Bloque 7. Phase 5: validación, exportación y archivos
+### Bloque 7. Phase 5: faltante bajo estrés y ajuste
 
-**TIME:** 24:17–27:55 (3:38)
+**TIME:** 23:18–25:12 (1:54)
 
-**WHAT I DO:** + Code → tipear 2 tramos → Run → señalar el reporte y los mínimos → Files: refrescar, señalar los cinco entregables y abrir el forecast → cerrar el visor.
+**WHAT I DO:** + Code → tipear 2 tramos → Run → señalar los mínimos.
 
-**WHERE:** **+ Code** arriba a la izquierda; la celda 7 aparece debajo del gráfico. Panel Files a la izquierda: botón de refrescar (flecha circular) arriba del panel.
+**WHERE:** **+ Code** arriba a la izquierda; la celda 7 aparece debajo del gráfico.
 
 **SAY:**
 
 > 🖱️ I'm clicking plus Code at the top left, to add cell seven below the chart.
 
-> 🗣️⌨️ First line of cell seven: the risk report. The draw, and leverage after drawing it: all debt plus the draw, over EBITDA.
+> 🗣️⌨️ First line of cell seven: y, the gap of the stressed plan, with the same G.
+
+```python
+y = G(t.stress)
+```
+*(15 caracteres · ~7 s)*
+
+> 🗣️⌨️ Next lines: the fix. The term loan payment falls in week 8 (eight), so I defer y of it: cash from week 8 (eight) on is y higher. Then the lowest cash of every scenario.
+
+```python
+t["adjusted"] = t.stress + y * (t.index >= 8)
+t.min()
+```
+*(53 caracteres · ~24 s)*
+
+> 🖱️ I'm clicking Run on cell seven, and pointing at stress: about 431 (four hundred thirty-one) thousand, so about 69 (sixty-nine) thousand short.
+
+> 🖱️ I'm pointing at adjusted, the last row: about 506 (five hundred six) thousand, above the minimum.
+
+> 🟢 Deferring 75 (seventy-five) of the 168 (one hundred sixty-eight) thousand, agreed now with the same bank, closes the gap without new debt.
+
+> 🖱️ I'm pointing at base, credit_stress and levers: all below 500 (five hundred) thousand, rejected. Combined: about 711 (seven hundred eleven) thousand.
+
+**WHY:** cuantifica el faltante del plan cuando también se ajusta el crédito, y lo cubre con una medida práctica: diferir parte de la cuota del TL-01 de la semana 8 con el mismo banco. Es menos que la cuota ($75,000 de $168,000) y no agrega deuda.
+
+**EXPECTED RESULT:** `base 301347.18`, `credit 536347.18`, `credit_stress 250306.08`, `levers 485706.85`, `combined 710706.85`, `stress 430766.74`, `adjusted 505766.74`.
+
+**VERIFY BEFORE CONTINUING:** `adjusted` es mayor que 500,000.
+
+📘 **What each line does** (para vos, no se lee):
+
+- `y = G(t.stress)`: stressed shortfall, rounded up to 25,000 (75,000).
+- `t["adjusted"] = t.stress + y * (t.index >= 8)`: stressed plan with y of the week 8 TL-01 payment deferred beyond week 13.
+- `t.min()`: lowest weekly cash per scenario.
+
+---
+
+### Bloque 8. Phase 5: resumen, validación y archivos
+
+**TIME:** 25:12–27:56 (2:43)
+
+**WHAT I DO:** + Code → tipear 2 tramos → Run → señalar el resumen → Files: refrescar, señalar los cinco entregables y abrir el reporte de riesgo → cerrar el visor.
+
+**WHERE:** **+ Code** arriba a la izquierda; la celda 8 aparece debajo de la salida de la celda 7. Panel Files a la izquierda: botón de refrescar (flecha circular) arriba del panel.
+
+**SAY:**
+
+> 🖱️ I'm clicking plus Code at the top left, to add cell eight.
+
+> 🗣️⌨️ First line of cell eight: the risk report. The draw, and leverage after it: all debt plus the draw, over EBITDA.
 
 ```python
 k = pd.Series({"draw": x, "leverage": (debt.drawn.sum() + x) / r.ltm_ebitda})
 ```
 *(77 caracteres · ~34 s)*
 
-> 🗣️⌨️ Last lines of cell seven: export the five files, show the risk report, and the minimum cash of each scenario.
+> 🗣️⌨️ Last line of cell eight: the summary function prints the executive summary with its checks, and exports the five files.
 
 ```python
-export()
-print(k)
-t.min()
+summary()
 ```
-*(25 caracteres · ~11 s)*
+*(9 caracteres · ~4 s)*
 
-> 🖱️ I'm clicking the Run button on the left of cell seven.
+> 🖱️ I'm clicking the Run button on the left of cell eight.
 
-> 🖱️ I'm pointing at draw under cell seven: 225 (two hundred twenty-five) thousand. That's below the 235 (two hundred thirty-five) thousand capacity.
+> 🖱️ I'm pointing at the plan line of the summary: 225 (two hundred twenty-five) thousand drawn, leverage 3.49 (three point four nine) times.
 
-> 🖱️ I'm pointing at leverage: 3.49 (three point four nine) times, just under the 3.5 (three point five) covenant.
+> 🟢 Legal, but tight: almost no covenant room left.
 
-> 🟢 The plan is legal, but tight: there's almost no covenant room left. That's the main remaining risk.
+> 🖱️ I'm pointing at the stress lines: only 61 (sixty-one) percent of the draw available, and leverage 3.41 (three point four one) times.
 
-> 🖱️ I'm pointing at the minimum for base and levers: about 301 (three hundred one) thousand and about 486 (four hundred eighty-six) thousand, both below 500 (five hundred) thousand. Rejected.
+> 🖱️ I'm pointing at the recommendation and at CHECKS: True.
 
-> 🖱️ I'm pointing at credit and credit_stress: about 536 (five hundred thirty-six) thousand, but about 348 (three hundred forty-eight) thousand under stress. Rejected.
+> 🟢 My recommendation: defer 179 (one hundred seventy-nine) thousand of discretionary spend, stretch only non-critical suppliers, draw 225 (two hundred twenty-five) thousand, and agree the term loan deferral now, before it's needed.
 
-> 🖱️ I'm pointing at combined and stress: about 711 (seven hundred eleven) thousand and about 519 (five hundred nineteen) thousand. Both above the minimum.
+> 🖱️ I'm clicking the refresh button at the top of the Files panel, to see the five new files next to the untouched inputs.
 
-> 🟢 So my recommendation is the combined plan: defer 179 (one hundred seventy-nine) thousand of discretionary spend, stretch only the non-critical suppliers, and draw 225 (two hundred twenty-five) thousand on the revolver. It holds even if Northwind pays two weeks later.
+> 🖱️ I'm double-clicking liquidity_risk_report.csv (liquidity risk report) in the Files panel, to open it on the right.
 
-> 🖱️ I'm clicking the refresh button at the top of the Files panel, to see the new files.
-
-> 🖱️ I'm pointing at the five new files in the Files panel: cash position, 13-week (thirteen-week) forecast, borrowing base, scenario comparison and risk report, next to the five untouched inputs.
-
-> 🖱️ I'm double-clicking 13_week_liquidity_forecast.csv (thirteen week liquidity forecast) in the Files panel, to open it on the right and check it saved correctly.
-
-> 🖱️ I'm pointing at the columns in the viewer: week, outflow, inflow and close, the same 13 (thirteen) rows as cell four.
+> 🖱️ I'm pointing at its rows: the first week below the minimum, availability and headroom under stress, and the five assumptions to monitor.
 
 > 🖱️ I'm closing the file viewer with the X on its tab, to go back to the notebook.
 
-**WHY:** se verifican las tres restricciones a la vez: caja mínima (los dos escenarios elegidos ≥ 500,000), límite de giro (225,000 ≤ 235,000) y covenant (3.49x ≤ 3.5x). Las alternativas rechazadas quedan con su número.
+**WHY:** el resumen ejecutivo sale de las variables del notebook. Los controles verifican caja mínima (combinado y ajustado ≥ 500,000), límites de giro (225,000 ≤ 235,000; 75,000 ≤ 168,000) y covenant (3.49x y 3.41x ≤ 3.5x).
 
 **EXPECTED RESULT:**
 
-- `draw 225000.0`, `leverage 3.490654`.
-- `base 301347.18`, `credit 536347.18`, `credit_stress 348448.52`, `levers 485706.85`, `combined 710706.85`, `stress 518909.18`.
-- En Files: los cinco CSV de entrada y los cinco nuevos.
+- `EXECUTIVE SUMMARY` con cinco puntos: semana 1 y $301,347 en la semana 9; giro $225,000 y 3.49x; disponibilidad $136,858 (61%); $430,767 en la semana 11, faltante $69,233 y 3.41x; diferir $75,000 de $168,000 → $505,767.
+- `CHECKS: True`.
+- En Files: los cinco CSV de entrada y los cinco nuevos. El reporte de riesgo tiene 15 filas numéricas y 5 de monitoreo.
 
-**VERIFY BEFORE CONTINUING:** los cinco archivos nuevos aparecen en Files. Si el doble clic no abre el visor, no insistas: 🖱️ *"The viewer didn't open, so I'm pointing at the file in the Files panel instead."* y seguí.
+**VERIFY BEFORE CONTINUING:** `CHECKS: True` y los cinco archivos nuevos en Files. Si el doble clic no abre el visor, no insistas: 🖱️ *"The viewer didn't open, so I'm pointing at the file in the Files panel instead."* y seguí.
 
 📘 **What each line does** (para vos, no se lee):
 
 - `k = pd.Series({"draw": x, "leverage": (debt.drawn.sum() + x) / r.ltm_ebitda})`: recommended draw and resulting leverage.
-- `export()`: writes the five deliverables (function from cell 1).
-- `print(k)`: shows the risk report.
-- `t.min()`: lowest weekly cash per scenario.
+- `summary()`: builds the stress metrics `K`, prints the executive summary and the validation checks, then calls `export()`, which writes the five deliverables (the risk report joins `k`, `K` and the monitoring items).
 
 ---
 
-### Bloque 8. Epilogue
+### Bloque 9. Epilogue
 
-**TIME:** 27:55–29:22 (1:27)
+**TIME:** 27:56–29:03 (1:08)
 
 **WHAT I DO:** Cmd + S → scroll lento hacia arriba, sin tipear. Recién **después** abrís TaskRecorder para detener la grabación.
 
-**WHERE:** Colab, desde la celda 7 hasta la celda 1.
+**WHERE:** Colab, desde la celda 8 hasta la celda 1.
 
 **SAY:**
 
-> 🖱️ I'm pressing Command and S to save the notebook; the save message appears at the bottom left.
-
-> 🖱️ I'm scrolling up slowly through the notebook, from cell seven back to cell one, to recap.
+> 🖱️ I'm pressing Command and S to save, and scrolling up slowly from cell eight to cell one, to recap.
 
 > 🟢 My approach: rebuild free cash from the bank, replace management's on-time assumption with real customer delays, then size the financing against the real limits, not the headline commitment.
 
-> 🟢 The key decisions: pending checks reduce cash, restricted cash doesn't count, Northwind is capped at 25 (twenty-five) percent, and critical suppliers are never stretched.
+> 🟢 The hardest part was Northwind: almost half of receivables, paying a month late. If it slips, collections and borrowing capacity fall together, so I stressed both.
 
-> 🟢 The hardest part was Northwind: almost half of receivables, paying a month late. The draw is sized so the plan survives if it slips even more.
+> 🟢 Remaining risks: leverage at 3.49 (three point four nine) times, the bank's borrowing base terms, and supplier goodwill. Before the stress hits, I'd sign the term loan deferral. Thanks for watching!
 
-> 🟢 Remaining risks: leverage ends at 3.49 (three point four nine) times, so there's no room for another draw, and stretching suppliers costs some goodwill. With more time, I'd negotiate covenant headroom with the bank. Thanks for watching!
-
-**WHY:** es el resumen ejecutivo: enfoque, decisiones, desafío, recomendación y riesgos que quedan.
+**WHY:** es el resumen ejecutivo: enfoque, desafío, recomendación y riesgos que quedan.
 
 ---
 
@@ -740,6 +820,9 @@ t.min()
 | `NameError: cash0` en la celda 4 | La celda 2 no corrió: `c` usa `cash0`. Corré la celda 2 y después la 4. |
 | La celda 4 no da 301,347 en la semana 9 | Revisá `"2026-08-22"` en la celda 3 y el `// 7` de la celda 4. |
 | La celda 5 no da 235,000 en `leverage` | Revisá `debt.drawn.sum()` (suma las tres líneas de deuda, no solo el revolver). |
+| La celda 5 no da 136,857.56 en `stress` | Revisá `B(E(.1))`: es punto uno, el 10%. |
+| `NameError: K` o `t.adjusted` en la celda 8 | La celda 7 no corrió. Runtime → Run before. |
+| `CHECKS: False` | Alguna celda se tipeó distinto. Compará los mínimos de la celda 7 con el EXPECTED RESULT. |
 | El gráfico muestra texto debajo | Falta el `;` al final de `t.plot().axhline(500000, color="k");`. No es un error: seguí. |
 | Hay que volver a correr todo | Los CSV de entrada nunca se reescriben: alcanza con Runtime → Run all. |
 
@@ -761,11 +844,12 @@ t.min()
 - [ ] `590088.2 / -64150.0 / 381900.0` (celda 2).
 - [ ] Northwind 26.5 (celda 3).
 - [ ] Semana 9 = 301,347.18 (celda 4).
-- [ ] `leverage 235000.0` como mínimo (celda 5).
-- [ ] El gráfico con seis líneas y la línea de 500,000 (celda 6).
-- [ ] `draw 225000`, `leverage 3.49` y los seis mínimos (celda 7).
+- [ ] `leverage 235000.00` como mínimo y `stress 136857.56` (celda 5).
+- [ ] El gráfico con seis líneas y la línea de 500,000; `stress` debajo en las semanas 8 a 11 (celda 6).
+- [ ] `stress 430766.74` y `adjusted 505766.74` (celda 7).
+- [ ] Resumen ejecutivo y `CHECKS: True` (celda 8).
 - [ ] En Files: `reconciled_cash_position.csv`, `13_week_liquidity_forecast.csv`, `borrowing_base_analysis.csv`, `scenario_comparison.csv` y `liquidity_risk_report.csv`.
-- [ ] Después: descargá `liquidity_assessment.ipynb` y los cinco CSV generados. Armá **Deliverables.zip** con eso y los cinco CSV de entrada sin tocar. Marcá en Studio la opción de archivos generados con IA.
+- [ ] Después: descargá `liquidity_assessment.ipynb` y los cinco CSV generados. Armá **deliverables.zip** con eso y los cinco CSV de entrada sin tocar (ya hay uno armado en esta carpeta, generado con el mismo código: reemplazalo por el tuyo). Marcá en Studio la opción de archivos generados con IA.
 
 ## Checklist de decisiones que debo explicar
 
@@ -774,7 +858,9 @@ t.min()
 - [ ] **Mora mediana de 90 días** en vez del supuesto de cobro en plazo; no se aceleran cobranzas (no hay evidencia).
 - [ ] **AR elegible:** sin disputadas y con tope de 25% por cliente (supuesto documentado).
 - [ ] **Capacidad real** = mínimo de tres límites; manda el covenant ($235,000).
+- [ ] **Estrés del crédito (revisión):** límite de concentración de 25% → 10%; la capacidad cae a $136,858 (61% del giro) y manda la base de préstamo.
+- [ ] **Faltante bajo estrés:** $69,233 en la semana 11 → diferir $75,000 de la cuota de $168,000 del TL-01 (semana 8) → $505,767, sin deuda nueva.
 - [ ] **Proveedores críticos** nunca se estiran.
 - [ ] **El giro se dimensiona con estrés**, no con el caso base.
 - [ ] **Alternativas rechazadas** con su número: base, solo crédito, solo palancas.
-- [ ] **Riesgos que quedan:** covenant al límite (3.49x), Northwind, relación con proveedores.
+- [ ] **Riesgos que quedan:** covenant al límite (3.49x; 3.41x bajo estrés), Northwind, términos de la base de préstamo, relación con proveedores.
