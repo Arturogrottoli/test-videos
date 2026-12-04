@@ -4,7 +4,7 @@ Guion para grabar la tarea **m6my09d0** en **Google Colab** (app principal), con
 
 > **Goal:** *I will perform a focused financial due diligence assessment of a simulated acquisition target, investigating revenue recognition discrepancies, accounts receivable recoverability, and the validity of management-proposed EBITDA adjustments. I will use cross-source reconciliations and historical transaction analysis to quantify material earnings and working capital risks, producing a reproducible financial analysis and an evidence-based findings report to support the acquiring company's investment decision.*
 
-**Duración estimada: ~28:42, con 34% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Objetivo 20–25 min; límite absoluto 30:00. Si tipeás a 120 car./min da ~29:55 y 37%: practicá hasta tipear cada tramo en el tiempo indicado.
+**Duración estimada: ~28:40, con 34% de tipeo** (tipeando a 135 car./min; ya cuenta los números leídos en palabras). Objetivo 20–25 min; límite absoluto 30:00. Si tipeás a 120 car./min da ~29:54 y 37%: practicá hasta tipear cada tramo en el tiempo indicado.
 
 **Punto de partida al grabar:**
 
@@ -30,21 +30,21 @@ Guion para grabar la tarea **m6my09d0** en **Google Colab** (app principal), con
 
 | # | Bloque | Fase | Celda | TIME | Duración |
 | - | ------ | ---- | ----- | ---- | -------- |
-| 0 | Opening | — | — | 0:00–1:39 | 1:39 |
-| 1 | Celda 1: carga e inspección | 1. Opening and data inspection | 1 | 1:39–3:40 | 2:00 |
-| 2 | Phase 1: qué contiene el libro mayor | 1. Opening and data inspection | 2 | 3:40–4:50 | 1:11 |
-| 3 | Phase 2: conciliación entre fuentes | 2. Revenue reconciliation | 3 | 4:50–6:52 | 2:02 |
-| 4 | Phase 2: rastreo del corte de ingresos | 2. Revenue reconciliation | 4 | 6:52–8:06 | 1:14 |
-| 5 | Phase 2: transacciones duplicadas | 2. Revenue reconciliation | 5 | 8:06–9:45 | 1:38 |
-| 6 | Phase 3: respaldo de cada ajuste | 3. Quality of earnings | 6 | 9:45–11:53 | 2:09 |
-| 7 | Phase 3: evidencia de reestructuración y consultoría | 3. Quality of earnings | 7 | 11:53–13:32 | 1:38 |
-| 8 | Phase 3: veredictos y EBITDA normalizado | 3. Quality of earnings | 8 | 13:32–18:22 | 4:50 |
-| 9 | Phase 3: cuentas por cobrar vencidas | 3. Receivables | 9 | 18:22–21:01 | 2:39 |
-| 10 | Phase 3: facturación a IronBridge después de la administración | 3. Receivables | 10 | 21:01–22:17 | 1:16 |
-| 11 | Phase 4: los cinco hallazgos | 4. Findings and reporting | 11 | 22:17–25:18 | 3:01 |
-| 12 | Phase 4: informe PDF y validación | 4. Findings and reporting | 12 | 25:18–27:37 | 2:18 |
-| 13 | Epilogue | — | — | 27:37–28:42 | 1:05 |
-| | **Total** | | | | **~28:42** |
+| 0 | Opening | — | — | 0:00–1:35 | 1:35 |
+| 1 | Celda 1: carga e inspección | 1. Opening and data inspection | 1 | 1:35–4:28 | 2:53 |
+| 2 | Phase 1: qué contiene el libro mayor | 1. Opening and data inspection | 2 | 4:28–5:39 | 1:11 |
+| 3 | Phase 2: conciliación entre fuentes | 2. Revenue reconciliation | 3 | 5:39–7:41 | 2:02 |
+| 4 | Phase 2: rastreo del corte de ingresos | 2. Revenue reconciliation | 4 | 7:41–8:51 | 1:10 |
+| 5 | Phase 2: transacciones duplicadas | 2. Revenue reconciliation | 5 | 8:51–10:27 | 1:36 |
+| 6 | Phase 3: respaldo de cada ajuste | 3. Quality of earnings | 6 | 10:27–12:35 | 2:09 |
+| 7 | Phase 3: evidencia de reestructuración y consultoría | 3. Quality of earnings | 7 | 12:35–14:13 | 1:37 |
+| 8 | Phase 3: veredictos y EBITDA normalizado | 3. Quality of earnings | 8 | 14:13–18:53 | 4:40 |
+| 9 | Phase 3: cuentas por cobrar vencidas | 3. Receivables | 9 | 18:53–21:18 | 2:25 |
+| 10 | Phase 3: facturación a IronBridge después de la administración | 3. Receivables | 10 | 21:18–22:34 | 1:16 |
+| 11 | Phase 4: los cinco hallazgos | 4. Findings and reporting | 11 | 22:34–25:35 | 3:01 |
+| 12 | Phase 4: informe PDF y validación | 4. Findings and reporting | 12 | 25:35–27:43 | 2:08 |
+| 13 | Epilogue | — | — | 27:43–28:40 | 0:57 |
+| | **Total** | | | | **~28:40** |
 
 *(Calculado con 130 palabras/min de narración, 135 caracteres/min de tipeo en silencio, todo sumado, más ~20 s de navegación y ejecución por bloque.)*
 
@@ -122,7 +122,7 @@ Guion para grabar la tarea **m6my09d0** en **Google Colab** (app principal), con
 
 Los cinco montos **no se suman**: son exposiciones de distinto tipo. Así se evita la doble contabilización.
 
-**Diferencias con la guía del instructor** (`reference/INSTRUCTOR_SOLUTION_GUIDE.md`):
+**Diferencias con la guía del instructor** (venía en el paquete original; se quitó de la carpeta y queda en el historial de git):
 
 - La guía acepta ADJ-004, ADJ-007 y ADJ-009 y llega a $3,331,874. Acá se califican, porque no hay evidencia en el libro mayor. ADJ-009 se rechazaría por el mismo motivo que ADJ-005.
 - La guía no ve que los $55,000 de consultoría no están en los estados mensuales.
@@ -153,10 +153,10 @@ Cada bloque tiene:
 
 | | Cantidad | Tiempo |
 | - | -------- | ------ |
-| Tipeo en vivo (celdas 2 a 12) | 1.325 caracteres | ~9.8 min a 135 car./min (~11.0 a 120) |
-| Narración | ~1.848 palabras | ~14.2 min |
-| Navegación y ejecución | 14 bloques | ~4.7 min |
-| **Total** | | **~28:42** (~29:55 si tipeás a 120 car./min) |
+| Tipeo en vivo (celdas 2 a 12) | 1.325 caracteres | ~9,8 min a 135 car./min (~11,0 a 120) |
+| Narración | ~1.845 palabras | ~14,2 min |
+| Navegación y ejecución | 14 bloques | ~4,7 min |
+| **Total** | | **~28:40** (~29:54 si tipeás a 120 car./min) |
 
 **Tipeo: ~34% del video a 135 car./min** (~37% a 120).
 
@@ -190,7 +190,7 @@ Cada bloque tiene:
 
 ### Bloque 0. Opening
 
-**TIME:** 0:00–1:39 (1:39)
+**TIME:** 0:00–1:35 (1:35)
 
 **WHAT I DO:** hablar con la descripción de la tarea en pantalla (menos de 20 s) → pestaña 3 (Damodaran): Cmd + F, `Machinery` → pasar a la segunda pestaña (Colab) → abrir el panel Files.
 
@@ -200,7 +200,7 @@ Cada bloque tiene:
 
 > 🟢 I will be beginning my task soon. Here is the workflow I have in mind. I'll reconcile revenue, test management's add-backs and the receivables, and deliver a notebook and a PDF report.
 
-> 🖱️ I'm clicking the third tab in Firefox: Professor Aswath Damodaran's NYU dataset, updated January 2026 (twenty twenty-six). It shows what US public companies are worth as a multiple of their EBITDA, by industry, which frames what each dollar of EBITDA is worth.
+> 🖱️ I'm clicking the third tab in Firefox: Professor Aswath Damodaran's NYU dataset, updated January 2026 (twenty twenty-six). It shows what US public companies are worth as a multiple of their EBITDA, by industry.
 
 > 🖱️ I'm pressing Command F and typing Machinery, the closest sector to an industrial components maker, and pointing at EV to EBITDA under "Only positive EBITDA firms", because Northstar is profitable.
 
@@ -220,9 +220,9 @@ Cada bloque tiene:
 
 ### Bloque 1. Celda 1: carga e inspección
 
-**TIME:** 1:39–3:40 (2:00)
+**TIME:** 1:35–4:28 (2:53)
 
-**WHAT I DO:** señalar cada grupo de líneas de la celda 1 (ya escrita) → Run → señalar las salidas.
+**WHAT I DO:** recorrer la celda 1 (ya escrita) de arriba abajo, señalando cada parte y bajando con scroll hasta `report()` y hasta los controles del final → Run → señalar las salidas.
 
 **WHERE:** celda 1, la única del notebook, a la derecha del panel Files. Botón Run (triángulo) a la izquierda de la celda.
 
@@ -319,17 +319,23 @@ m.groupby("Year")[["Revenue", "EBITDA", "Depreciation_Amortization", "EBIT", "Ne
 
 **SAY:**
 
-> 🖱️ I'm pointing at cell one. It's only setup, so I wrote it before recording: that cuts my typing time and leaves more of this video for explaining. Everything after it, I type live. It has four parts.
+> 🖱️ I'm pointing at cell one. It's only setup, so I wrote it before recording: that cuts my typing time and leaves more of this video for explaining. Everything after it, I type live.
 
-> 🖱️ Part one, at the top: the imports, and H, a fingerprint of each file, so at the end I can prove the evidence never changed.
+> 🖱️ The imports: pandas and numpy for tables, hashlib for file fingerprints, textwrap for the report text, and PdfPages to write the PDF.
 
-> 🖱️ Part two: I read the four files, add a year column and an unsigned ledger amount, so both sources compare by year. COA maps each ledger account to its line in the monthly financials.
+> 🖱️ FILES lists the four data room files. h takes a fingerprint of each one, and H stores them now, so in cell twelve I can prove the evidence never changed.
 
-> 🖱️ Part three, the report function: the PDF layout. Its why list gives the evidence for each adjustment, and the info list describes the five findings. Every amount and both charts come from cells I type live, so it only runs in cell twelve. Part four, at the bottom: the data checks.
+> 🖱️ Next I read them: g is the ledger, m the monthly financials, ar the receivables aging, a the management adjustments. I convert the ledger dates, add a year to both sources and an unsigned ledger amount, so they compare by year. COA maps each ledger account to its line in the monthly financials.
 
-> 🖱️ I'm clicking the Run button on the left of cell one.
+> 🖱️ I'm scrolling down to the report function, which writes the PDF. f formats dollars, wr wraps paragraphs, and the why list gives the evidence behind each of the nine verdicts, which I'll show live in cells six and seven.
 
-> 🖱️ I'm pointing at the checks under cell one: no nulls, no duplicates, and debits equal credits.
+> 🖱️ Below it, the six sections: executive summary and recommendation, reconciliation, adjustments, receivables and working capital, the five findings, and limitations. The info list gives each finding its records, calculation, impact, follow-up and confidence.
+
+> 🖱️ At the end it splits the text into pages and adds the two charts to the last one. Every amount comes from cells I type live, so it only runs in cell twelve.
+
+> 🖱️ I'm scrolling to the bottom: data checks for each file, the ledger balance, the aging invoices, and a yearly income statement.
+
+> 🖱️ I'm clicking the Run button on the left of cell one, and pointing at the checks: no nulls, no duplicates, and debits equal credits.
 
 > 🖱️ I'm pointing at the receivables line: none of the 9 (nine) aging invoices exists in the ledger, so I can't tie the aging to the books.
 
@@ -364,7 +370,7 @@ m.groupby("Year")[["Revenue", "EBITDA", "Depreciation_Amortization", "EBIT", "Ne
 
 ### Bloque 2. Phase 1: qué contiene el libro mayor
 
-**TIME:** 3:40–4:50 (1:11)
+**TIME:** 4:28–5:39 (1:11)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar dos cuentas.
 
@@ -399,7 +405,7 @@ g.groupby("Account_Name")[["Debit", "Credit"]].sum()
 
 ### Bloque 3. Phase 2: conciliación entre fuentes
 
-**TIME:** 4:50–6:52 (2:02)
+**TIME:** 5:39–7:41 (2:02)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar Revenue y SGA_Expenses.
 
@@ -446,7 +452,7 @@ rec
 
 ### Bloque 4. Phase 2: rastreo del corte de ingresos
 
-**TIME:** 6:52–8:06 (1:14)
+**TIME:** 7:41–8:51 (1:10)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las dos filas.
 
@@ -466,7 +472,7 @@ c
 
 > 🖱️ I'm clicking Run on cell four, and pointing at the invoice: Cascade Engineering, dated December 28 (twenty-eight), posted January 8 (eight).
 
-> 🟢 The ledger booked it eleven days late, in the wrong year; the monthly financials are right on an accrual basis. It's a cutoff error: a reclassification between years, not an EBITDA adjustment.
+> 🟢 The ledger booked it eleven days late, in the wrong year. It's a cutoff error: a reclassification between years, not an EBITDA adjustment.
 
 **WHY:** separa error de timing: es la única línea que cruza de año, y el monto coincide exacto con la diferencia de la celda 3.
 
@@ -483,7 +489,7 @@ c
 
 ### Bloque 5. Phase 2: transacciones duplicadas
 
-**TIME:** 8:06–9:45 (1:38)
+**TIME:** 8:51–10:27 (1:36)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las dos filas.
 
@@ -503,7 +509,7 @@ d
 
 > 🖱️ I'm clicking Run on cell five, and pointing at PO-2024-0892: TechServ, 42,300 (forty-two thousand three hundred) twice, three days apart, in two journals.
 
-> 🟢 One posting is real, so the overstatement is 42,300 (forty-two thousand three hundred), not the 84,600 (eighty-four thousand six hundred) debited. And it's a 2024 (twenty twenty-four) cost, so it doesn't touch 2025 (twenty twenty-five) EBITDA.
+> 🟢 One posting is real, so the overstatement is 42,300 (forty-two thousand three hundred), not 84,600 (eighty-four thousand six hundred). And it's a 2024 (twenty twenty-four) cost, outside 2025 (twenty twenty-five) EBITDA.
 
 **WHY:** cuantifica sin doble conteo: el exceso es una sola de las dos copias. También se ubica el año, para no mezclarlo con el EBITDA de 2025.
 
@@ -520,7 +526,7 @@ d
 
 ### Bloque 6. Phase 3: respaldo de cada ajuste
 
-**TIME:** 9:45–11:53 (2:09)
+**TIME:** 10:27–12:35 (2:09)
 
 **WHAT I DO:** pestaña 4 de Firefox (SEC) → señalar la Question 100.01, la primera debajo del título → volver a la pestaña 2 (Colab) → + Code → tipear 1 tramo → Run → scroll a la derecha de la salida → señalar la columna `in_gl`.
 
@@ -563,7 +569,7 @@ a
 
 ### Bloque 7. Phase 3: evidencia de reestructuración y consultoría
 
-**TIME:** 11:53–13:32 (1:38)
+**TIME:** 12:35–14:13 (1:37)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar las filas de reestructuración y de consultoría.
 
@@ -586,7 +592,7 @@ g[g.Account_Code.eq(6100) | g.Counterparty.str.contains("Consult")]
 
 > 🖱️ I'm pointing at the consulting rows: 55,000 (fifty-five thousand), reference CONS-2025-Q4.
 
-> 🟢 It's the only consulting in the ledger, and the 55,000 (fifty-five thousand) missing from the management accounts: the ERP add-back has no support, and the real cost isn't in reported EBITDA.
+> 🟢 It's the only consulting in the ledger, and it's missing from the management accounts: the ERP add-back has no support, and the real cost isn't in reported EBITDA.
 
 **WHY:** las dos decisiones más discutibles se apoyan en asientos concretos: la recurrencia (dos cargos en meses consecutivos de dos años) y la consultoría (un documento distinto, por otro monto, y fuera de los estados mensuales).
 
@@ -602,7 +608,7 @@ g[g.Account_Code.eq(6100) | g.Counterparty.str.contains("Consult")]
 
 ### Bloque 8. Phase 3: veredictos y EBITDA normalizado
 
-**TIME:** 13:32–18:22 (4:50)
+**TIME:** 14:13–18:53 (4:40)
 
 **WHAT I DO:** + Code → tipear 5 tramos → Run → señalar los tres valores.
 
@@ -659,9 +665,9 @@ E.plot.bar(rot=0);
 
 > 🖱️ I'm clicking Run on cell eight, and pointing at the three values and the bars: about 3.16 (three point one six) million reported, about 3.55 (three point five five) million for management, and about 3.1 (three point one) million defensible.
 
-> 🟢 Defensible is reported minus the missing consulting. Rejected: restructuring, depreciation, which this EBITDA already excludes, and ERP consulting, because the ledger contradicts it: a different document, for a different amount. The legal settlement is 2024 (twenty twenty-four), so it doesn't touch 2025 (twenty twenty-five).
+> 🟢 Defensible is reported minus the missing consulting. Rejected: restructuring, depreciation, which EBITDA already excludes, and ERP consulting, which the ledger contradicts. The legal settlement is 2024 (twenty twenty-four).
 
-> 🟢 Qualified: owner pay, rent and FX, 174,500 (one hundred seventy-four thousand five hundred). Nothing contradicts them, but payroll and SG&A are monthly totals, so they need the CEO contract, a lease study and the FX schedule.
+> 🟢 Qualified: owner pay, rent and FX, 174,500 (one hundred seventy-four thousand five hundred). Nothing contradicts them, but they need the CEO contract, a lease study and the FX schedule.
 
 > 🟢 So the gap is 444,500 (four hundred forty-four thousand five hundred), about 14% (fourteen percent) of reported EBITDA. At 16.2 (sixteen point two) times, that's about 7.2 (seven point two) million of value.
 
@@ -684,7 +690,7 @@ E.plot.bar(rot=0);
 
 ### Bloque 9. Phase 3: cuentas por cobrar vencidas
 
-**TIME:** 18:22–21:01 (2:39)
+**TIME:** 18:53–21:18 (2:25)
 
 **WHAT I DO:** + Code → tipear 2 tramos → Run → señalar los tramos de antigüedad y los tres clientes.
 
@@ -712,15 +718,15 @@ w
 
 > 🖱️ I'm clicking Run on cell nine, and pointing at the buckets: over 90 (ninety) days is 423,400 (four hundred twenty-three thousand four hundred), about 35% (thirty-five percent) of the book.
 
-> 🖱️ I'm pointing at IronBridge Works in the table: 312,800 (three hundred twelve thousand eight hundred), 407 (four hundred seven) days overdue, in administration, with legal counsel engaged.
+> 🖱️ I'm pointing at IronBridge Works in the table: 312,800 (three hundred twelve thousand eight hundred), 407 (four hundred seven) days overdue, in administration.
 
-> 🟢 That's insolvency, not slow payment. A full provision takes receivables from 1,196,200 (one million one hundred ninety-six thousand two hundred) to 883,400 (eight hundred eighty-three thousand four hundred).
+> 🟢 That's insolvency, not slow payment, so I provide for it in full: about 26% (twenty-six percent) of receivables.
 
-> 🖱️ I'm pointing at Keystone and Cascade: 110,600 (one hundred ten thousand six hundred) together, and neither is disputed.
+> 🖱️ I'm pointing at Keystone and Cascade: neither is disputed.
 
-> 🟢 With no receipts in the ledger, the evidence is insufficient. I flag them, but I don't provide for them.
+> 🟢 With no receipts in the ledger, I flag them, but I don't provide for them.
 
-> 🟢 I can't rebuild net working capital from this ledger: it has no customer receipts and no supplier payments. So my working-capital adjustment is the IronBridge provision, about 26% (twenty-six percent) of receivables.
+> 🟢 I can't rebuild net working capital from this ledger: it has no customer receipts and no supplier payments. So my working-capital adjustment is that provision.
 
 **WHY:** el paso 3 del plan pide la exposición por tramo de antigüedad; el paso 5, el capital de trabajo, que este libro mayor no permite recalcular (se dice como limitación). Se distingue riesgo de cobro (insolvencia documentada) de demora común. Donde la evidencia no alcanza, se dice explícitamente y no se inventa una previsión.
 
@@ -738,7 +744,7 @@ w
 
 ### Bloque 10. Phase 3: facturación a IronBridge después de la administración
 
-**TIME:** 21:01–22:17 (1:16)
+**TIME:** 21:18–22:34 (1:16)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar fechas y montos.
 
@@ -775,7 +781,7 @@ ib
 
 ### Bloque 11. Phase 4: los cinco hallazgos
 
-**TIME:** 22:17–25:18 (3:01)
+**TIME:** 22:34–25:35 (3:01)
 
 **WHAT I DO:** + Code → tipear 4 tramos → Run → señalar los cinco montos.
 
@@ -837,7 +843,7 @@ F
 
 ### Bloque 12. Phase 4: informe PDF y validación
 
-**TIME:** 25:18–27:37 (2:18)
+**TIME:** 25:35–27:43 (2:08)
 
 **WHAT I DO:** + Code → tipear 1 tramo → Run → señalar la salida → Files: refrescar, descargar el PDF → abrirlo en Firefox y recorrerlo → volver a la pestaña de Colab.
 
@@ -863,9 +869,7 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 
 > 🖱️ I'm clicking the PDF in Firefox's downloads panel, at the top right, to open it in a new tab.
 
-> 🖱️ I'm pointing at the executive summary: the same figures as cells eight and nine, plus my recommendation.
-
-> 🖱️ I'm scrolling past the verdicts and the five findings, each with records, calculation, impact, follow-up and confidence, to page two: limitations and the two charts.
+> 🖱️ I'm scrolling through the PDF: the same figures as the notebook, my recommendation, and the two charts on page two.
 
 > 🖱️ I'm clicking the Colab tab at the top of Firefox, to go back to the notebook.
 
@@ -884,7 +888,7 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 
 ### Bloque 13. Epilogue
 
-**TIME:** 27:37–28:42 (1:05)
+**TIME:** 27:43–28:40 (0:57)
 
 **WHAT I DO:** Cmd + S → File → Download → Download .ipynb → scroll lento hacia arriba, sin tipear. Recién **después** abrís TaskRecorder para detener la grabación.
 
@@ -892,7 +896,7 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 
 **SAY:**
 
-> 🖱️ I'm pressing Command S to save, then choosing File, Download, Download .ipynb, so the analysis notebook sits next to the report PDF.
+> 🖱️ I'm pressing Command S to save, then choosing File, Download, Download .ipynb, my second deliverable.
 
 > 🖱️ I'm scrolling up slowly from cell twelve to cell one, to recap.
 
@@ -900,7 +904,7 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 
 > 🟢 For the deal: price on defensible EBITDA, ask for a specific indemnity or escrow for IronBridge, and set the working-capital peg net of that provision.
 
-> 🟢 Before signing, I'd request IronBridge's administration report, the ERP invoices, TechServ's credit note, the 2026 (twenty twenty-six) restructuring plan and bank statements. Thanks for watching!
+> 🟢 Before signing, I'd request the documents listed in the report's limitations. Thanks for watching!
 
 **WHY:** es el resumen ejecutivo: número defendible, riesgos de capital de trabajo, la consecuencia para el precio y los pedidos de información antes de cerrar.
 
@@ -935,7 +939,6 @@ print(rec.Revenue.sum(), d.Debit.sum() - F.iloc[1], a.verdict.notna().all(), h()
 - [ ] Zoom (`Cmd + +`). Firefox en una sola ventana: pestaña 1 descripción de la tarea, 2 Colab, 3 Damodaran (vebitda.html), 4 SEC (non-gaap-financial-measures). Las cuatro cargadas, arriba de todo.
 - [ ] Revisá que la fila Machinery de Damodaran siga en 16.22; si cambió, usá el valor nuevo en el bloque 0 y en la celda 8.
 - [ ] Que no se vea información personal: en Colab, la foto o el email de la cuenta de Google arriba a la derecha (usá una cuenta sin datos personales o tapá esa zona); en Firefox, sin barra de favoritos ni sesiones personales.
-- [ ] La carpeta [reference/](reference/) tiene la guía del instructor: **no la abras en el video**.
 
 ## Checklist de resultados que deben quedar generados
 
